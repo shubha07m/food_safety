@@ -1,8 +1,8 @@
 {
   "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
-  "generated_at": "2026-11-28T21:44:07.839131+00:00",
+  "generated_at": "2026-11-29T03:02:07.155426+00:00",
   "pipeline_version": "0.3.0",
-  "record_count": 38,
+  "record_count": 37,
   "records": [
     {
       "automatic_validation": null,
@@ -624,11 +624,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "ea6938383c905d40ca51e28c78e24c2ae4795c80dea76b44577133f9917c0192",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T03:02:07.155426Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "a67b3fcd2cd7c1d234cddf9f5e1dbf280f15858b4f06e55b820c656583a731a4",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-28T12:57:06.719217Z",
-      "last_successful_evidence_check_at": "2026-11-28T12:57:06.719217Z",
+      "last_source_checked_at": "2026-11-29T03:02:07.155426Z",
+      "last_successful_evidence_check_at": "2026-11-29T03:02:07.155426Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -648,7 +654,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-11-28T12:57:06.719217Z",
+      "record_updated_at": "2026-11-29T03:02:07.155426Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -4889,11 +4895,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "0ad0a25077405e620fc16abbb951c12e4414f18b734eaab31a2d118a657be976",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T03:02:07.155426Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "d0953bdb427d5bd1ec09f0ddf131f5a29e593efc216b94d4b4ac6a711b8595a3",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-28T12:57:06.719217Z",
-      "last_successful_evidence_check_at": "2026-11-28T12:57:06.719217Z",
+      "last_source_checked_at": "2026-11-29T03:02:07.155426Z",
+      "last_successful_evidence_check_at": "2026-11-29T03:02:07.155426Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -4913,7 +4925,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-11-28T12:57:06.719217Z",
+      "record_updated_at": "2026-11-29T03:02:07.155426Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Sonarpur",
@@ -5569,167 +5581,6 @@
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
       "verification_notes": "Supporting source context revalidated; original evidence retained.",
-      "verification_status": "SOURCE VERIFIED"
-    },
-    {
-      "automatic_validation": {
-        "extraction_evidence": {
-          "end": 198,
-          "match_method": "exact",
-          "original_quote": "State food safety department authorities on Friday ordered the closure of a popular restaurant in Salt Lake for 14 days following an inspection that found expired food items in the kitchen.",
-          "passage_id": "P055",
-          "source_revision_id": "3ee1dc939ccaf07979ea04b37abcc6e4eebc839039c844dc087164c3f29a966c",
-          "start": 9
-        },
-        "method": "source_grounded_candidate_v1",
-        "pipeline_version": "0.3.0",
-        "validated_at": "2026-11-28T02:40:27.327786Z"
-      },
-      "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
-      "derived_context": {
-        "action_category": "not reported",
-        "action_category_confidence": "unknown",
-        "action_category_method": null,
-        "action_category_reviewed": false,
-        "action_category_source": null,
-        "business_format": "unknown",
-        "business_format_confidence": "unknown",
-        "business_format_method": null,
-        "business_format_reviewed": false,
-        "business_format_source": null,
-        "derived_confidence": "unknown",
-        "derived_context_method": "Unknown; no contextual inference performed.",
-        "derived_context_sources": [],
-        "establishment_context": "unknown",
-        "establishment_context_confidence": "unknown",
-        "establishment_context_method": null,
-        "establishment_context_reviewed": false,
-        "establishment_context_source": null,
-        "latitude": null,
-        "location_method": null,
-        "location_precision": null,
-        "location_reviewed": false,
-        "location_source": null,
-        "longitude": null,
-        "menu_context": "unknown",
-        "menu_context_confidence": "unknown",
-        "menu_context_method": null,
-        "menu_context_reviewed": false,
-        "menu_context_source": null,
-        "normalized_area": null
-      },
-      "display_summary": "Source reports a source-reported food-safety event involving restaurant in Salt Lake.",
-      "establishment_id": null,
-      "event_id": "WBFS-2343d0cd3a88",
-      "evidence_support_status": "supported_as_of",
-      "extractor_id": "source_grounded_candidate",
-      "extractor_version": "1",
-      "first_published_at": "2026-11-28T02:40:27.327786Z",
-      "history": [
-        {
-          "at": "2026-11-28T02:40:27.327786Z",
-          "note": "Source-grounded LLM candidate auto-published after deterministic validation.",
-          "previous_record_sha256": null,
-          "status": "SOURCE VERIFIED"
-        }
-      ],
-      "is_fixture": false,
-      "last_source_checked_at": "2026-11-28T02:40:27.327786Z",
-      "last_successful_evidence_check_at": "2026-11-28T02:40:27.327786Z",
-      "llm": {
-        "fields_proposed": [
-          "area",
-          "establishment_name",
-          "reported_action",
-          "reported_authority",
-          "reported_observation"
-        ],
-        "llm_model": "gemini-3.5-flash-lite",
-        "llm_output_was_validated": true,
-        "llm_pipeline_version": "0.3.0",
-        "llm_provider": "gemini",
-        "llm_task": "structured source extraction",
-        "llm_task_version": "source_candidates_v2",
-        "llm_used": true,
-        "llm_used_at": "2026-11-28T02:40:37.486831Z",
-        "source_revision_id": "3ee1dc939ccaf07979ea04b37abcc6e4eebc839039c844dc087164c3f29a966c",
-        "validation_result": "passed"
-      },
-      "location_id": null,
-      "pipeline_version": "0.3.0",
-      "publication_status": "active",
-      "record_class": "inspection_evidence",
-      "record_created_at": "2026-11-28T02:40:27.327786Z",
-      "record_scope": "establishment_event",
-      "record_updated_at": "2026-11-28T02:40:27.327786Z",
-      "related_record_ids": [],
-      "reported_fact": {
-        "area": "Salt Lake",
-        "district": null,
-        "establishment_name": "restaurant",
-        "establishment_type": null,
-        "event_date": null,
-        "evidence": {
-          "area": {
-            "quote": "State food safety department authorities on Friday ordered the closure of a popular restaurant in Salt Lake for 14 days following an inspection that found expired food items in the kitchen.",
-            "source_url": "https://timesofindia.indiatimes.com/city/kolkata/food-safety-officials-close-salt-lake-restaurant-over-rotten-food/articleshow/136231556.cms"
-          },
-          "establishment_name": {
-            "quote": "State food safety department authorities on Friday ordered the closure of a popular restaurant in Salt Lake for 14 days following an inspection that found expired food items in the kitchen.",
-            "source_url": "https://timesofindia.indiatimes.com/city/kolkata/food-safety-officials-close-salt-lake-restaurant-over-rotten-food/articleshow/136231556.cms"
-          },
-          "reported_action": {
-            "quote": "State food safety department authorities on Friday ordered the closure of a popular restaurant in Salt Lake for 14 days following an inspection that found expired food items in the kitchen.",
-            "source_url": "https://timesofindia.indiatimes.com/city/kolkata/food-safety-officials-close-salt-lake-restaurant-over-rotten-food/articleshow/136231556.cms"
-          },
-          "reported_authority": {
-            "quote": "State food safety department authorities on Friday ordered the closure of a popular restaurant in Salt Lake for 14 days following an inspection that found expired food items in the kitchen.",
-            "source_url": "https://timesofindia.indiatimes.com/city/kolkata/food-safety-officials-close-salt-lake-restaurant-over-rotten-food/articleshow/136231556.cms"
-          },
-          "reported_observation": {
-            "quote": "State food safety department authorities on Friday ordered the closure of a popular restaurant in Salt Lake for 14 days following an inspection that found expired food items in the kitchen.",
-            "source_url": "https://timesofindia.indiatimes.com/city/kolkata/food-safety-officials-close-salt-lake-restaurant-over-rotten-food/articleshow/136231556.cms"
-          }
-        },
-        "formal_finding": null,
-        "legal_finding_status": "unknown",
-        "reported_action": "ordered the closure of a popular restaurant in Salt Lake for 14 days",
-        "reported_authority": "State food safety department authorities",
-        "reported_observation": "found expired food items in the kitchen",
-        "reported_quantity": null
-      },
-      "review": null,
-      "reviewed_associations": [],
-      "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
-      "sources": [
-        {
-          "archive_url": null,
-          "evidence_context": "State food safety department authorities on Friday ordered the closure of a popular restaurant in Salt Lake for 14 days following an inspection that found expired food items in the kitchen.",
-          "evidence_language": "en",
-          "evidence_locator": null,
-          "evidence_quote": "found expired food items in the kitchen",
-          "evidence_span_hash": "db110ae1098de97e37f49ea9807b282856596531ee9591303533cffae6c33211",
-          "origin_source_id": null,
-          "retrieved_at": "2026-11-28T02:40:27.327786Z",
-          "source_date": "2026-11-28",
-          "source_id": "SRC-cfb0b7e2b81f81a98c3d",
-          "source_language": "en",
-          "source_publisher": "The Times of India",
-          "source_relationship": "unknown",
-          "source_revision_id": "cb98d6e7463675115b9633e3c693ebd08670feb22a615b6a734635a0e493c4a1",
-          "source_title": "Food safety officials close Salt Lake restaurant over rotten food | Kolkata News - The Times of India",
-          "source_type": "news",
-          "source_url": "https://timesofindia.indiatimes.com/city/kolkata/food-safety-officials-close-salt-lake-restaurant-over-rotten-food/articleshow/136231556.cms",
-          "text_sha256": "cb98d6e7463675115b9633e3c693ebd08670feb22a615b6a734635a0e493c4a1",
-          "tier": "B"
-        }
-      ],
-      "superseded_by": null,
-      "validator_id": "objective_source_grounding",
-      "validator_version": "2",
-      "verification_notes": "LLM-assisted candidate; objective source-grounding and publication checks passed. Source verification is not an independent finding of fact.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
@@ -6941,11 +6792,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "8308e66585513b4689cc8f8be890d6b91a7b4c4cdf88c94d1df22712d1c124d8",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T03:02:07.155426Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "21884ec8c10af4250f5aab3831c597600ceaa2dc71165dd2684418009c3e02a8",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-28T12:57:06.719217Z",
-      "last_successful_evidence_check_at": "2026-11-28T12:57:06.719217Z",
+      "last_source_checked_at": "2026-11-29T03:02:07.155426Z",
+      "last_successful_evidence_check_at": "2026-11-29T03:02:07.155426Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -6965,7 +6822,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-11-28T12:57:06.719217Z",
+      "record_updated_at": "2026-11-29T03:02:07.155426Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Kamalgazi",
@@ -11971,11 +11828,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "5930eca0e30f913903212e89e1832f7c02edc74af76bf932eb3ad6c5747eb6ef",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T03:02:07.155426Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "3d986f1586b4ac3aafea70e19b5143cb67debefc55ab5f3c9aec826fc590485f",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-28T12:57:06.719217Z",
-      "last_successful_evidence_check_at": "2026-11-28T12:57:06.719217Z",
+      "last_source_checked_at": "2026-11-29T03:02:07.155426Z",
+      "last_successful_evidence_check_at": "2026-11-29T03:02:07.155426Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -12001,7 +11864,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-10-24T18:47:05.103646Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-11-28T12:57:06.719217Z",
+      "record_updated_at": "2026-11-29T03:02:07.155426Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Salt Lake",
@@ -14207,11 +14070,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "adcb98d883d1a84b1ba6ce294101c4f1859719959dc17047ab092247580e1243",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T03:02:07.155426Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "91696eecaa93e3f93fecc5af74472c8511327e84f3d122c94f08c878d18745be",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-28T12:57:06.719217Z",
-      "last_successful_evidence_check_at": "2026-11-28T12:57:06.719217Z",
+      "last_source_checked_at": "2026-11-29T03:02:07.155426Z",
+      "last_successful_evidence_check_at": "2026-11-29T03:02:07.155426Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -14237,7 +14106,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-10-31T12:22:33.306824Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-11-28T12:57:06.719217Z",
+      "record_updated_at": "2026-11-29T03:02:07.155426Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "শিয়ালদহ",
@@ -16232,11 +16101,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "f46b7157d23b14b253c1ba034620ce63517ad6a5a98932d7614f5bc832e5d2bf",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T03:02:07.155426Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "fe9f37feb02c7f0d445ac09b4fc97d3ed70367f09c411da48dd57e4de30870e0",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-28T12:57:06.719217Z",
-      "last_successful_evidence_check_at": "2026-11-28T12:57:06.719217Z",
+      "last_source_checked_at": "2026-11-29T03:02:07.155426Z",
+      "last_successful_evidence_check_at": "2026-11-29T03:02:07.155426Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -16256,7 +16131,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-11-28T12:57:06.719217Z",
+      "record_updated_at": "2026-11-29T03:02:07.155426Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -18341,11 +18216,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "75c1c2de2272648296617b3ceaf1a87cd25d8a954d3014d7c3aa3b769f333fca",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T03:02:07.155426Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "f7b8ec04c7be9f3f784b35c2c9ed90e88afc259734203a4b69e6ee2bf42f6924",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-28T12:57:06.719217Z",
-      "last_successful_evidence_check_at": "2026-11-28T12:57:06.719217Z",
+      "last_source_checked_at": "2026-11-29T03:02:07.155426Z",
+      "last_successful_evidence_check_at": "2026-11-29T03:02:07.155426Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -18365,7 +18246,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-11-28T12:57:06.719217Z",
+      "record_updated_at": "2026-11-29T03:02:07.155426Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -19062,11 +18943,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "b284f329cea7ad35c1f0353387a46564f35c1935c0e040fa0d8bcb7d0ccff2e0",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T03:02:07.155426Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "6b9758f1734c9767baac76d7bec94db571e2ff368db5f21d3bd5a624e5f2f881",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-28T12:57:06.719217Z",
-      "last_successful_evidence_check_at": "2026-11-28T12:57:06.719217Z",
+      "last_source_checked_at": "2026-11-29T03:02:07.155426Z",
+      "last_successful_evidence_check_at": "2026-11-29T03:02:07.155426Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -19086,7 +18973,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-11-28T12:57:06.719217Z",
+      "record_updated_at": "2026-11-29T03:02:07.155426Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -19811,11 +19698,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "d85f696a329eb96eb8bf6670cb7c34ef95aeff7f246b83d589afb34dac3f547e",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T03:02:07.155426Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "b0bedb19cb77efe565b45bd9b036e3b8b3c28745597bb012980abf38f8f91aaf",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-27T19:27:48.731876Z",
-      "last_successful_evidence_check_at": "2026-11-27T19:27:48.731876Z",
+      "last_source_checked_at": "2026-11-29T03:02:07.155426Z",
+      "last_successful_evidence_check_at": "2026-11-29T03:02:07.155426Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -19841,7 +19734,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-11T16:27:14.451761Z",
       "record_scope": "district_operation",
-      "record_updated_at": "2026-11-27T19:27:48.731876Z",
+      "record_updated_at": "2026-11-29T03:02:07.155426Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "পূর্ব মেদিনীপুর",
@@ -21171,11 +21064,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "f6a7aa3fd8b41f55891d99aebfed42955ed184d0dc0c6daa634c771cb6d9bb00",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T03:02:07.155426Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "24b2f972d1edc24d31c6f120e7a4fe2db34c1f0ba0b2bd74e0f00227b9c3975f",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-28T12:57:06.719217Z",
-      "last_successful_evidence_check_at": "2026-11-28T12:57:06.719217Z",
+      "last_source_checked_at": "2026-11-29T03:02:07.155426Z",
+      "last_successful_evidence_check_at": "2026-11-29T03:02:07.155426Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -21195,7 +21094,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-11-28T12:57:06.719217Z",
+      "record_updated_at": "2026-11-29T03:02:07.155426Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
