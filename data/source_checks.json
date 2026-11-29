@@ -54,14 +54,14 @@
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-11-29T03:02:07.155426+00:00",
-      "last_success": "2026-11-29T03:02:07.155426+00:00",
+      "last_attempt": "2026-11-29T13:20:36.861817+00:00",
+      "last_success": "2026-11-29T13:20:36.861817+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-1347e2c5ca6ae809cf01",
       "supported_records": {
-        "WBFS-512c7579c504": "2026-11-29T03:02:07.155426+00:00"
+        "WBFS-512c7579c504": "2026-11-29T13:20:36.861817+00:00"
       }
     },
     "SRC-1594b5e50579bf3c8e34": {
@@ -231,14 +231,14 @@
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-11-27T19:27:48.731876+00:00",
-      "last_success": "2026-11-27T19:27:48.731876+00:00",
+      "last_attempt": "2026-11-29T13:20:36.861817+00:00",
+      "last_success": "2026-11-29T13:20:36.861817+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-4b6362da3df85f8c3873",
       "supported_records": {
-        "WBFS-18d0aa99be3b": "2026-11-27T19:27:48.731876+00:00"
+        "WBFS-18d0aa99be3b": "2026-11-29T13:20:36.861817+00:00"
       }
     },
     "SRC-4c8cc315415119bda93f": {
@@ -254,6 +254,17 @@
       "supported_records": {
         "WBFS-7198af017d10": "2026-11-26T13:52:12.586840+00:00"
       }
+    },
+    "SRC-527a540932a526d89bc3": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-29T13:20:36.861817+00:00",
+      "last_success": "2026-11-29T13:20:36.861817+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-527a540932a526d89bc3"
     },
     "SRC-584628a25a17403f5d40": {
       "availability": "unavailable",
@@ -289,14 +300,14 @@
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-11-29T03:02:07.155426+00:00",
-      "last_success": "2026-11-29T03:02:07.155426+00:00",
+      "last_attempt": "2026-11-29T13:20:36.861817+00:00",
+      "last_success": "2026-11-29T13:20:36.861817+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-5bb7de0a745da6920dbe",
       "supported_records": {
-        "WBFS-b5b276373808": "2026-11-29T03:02:07.155426+00:00"
+        "WBFS-b5b276373808": "2026-11-29T13:20:36.861817+00:00"
       }
     },
     "SRC-5e75a5854c92dfd9b398": {
@@ -478,6 +489,17 @@
       "reason": null,
       "review_due": false,
       "source_id": "SRC-8fa85f586a906bb80c9d"
+    },
+    "SRC-952cdb8ea3e764ffdb1a": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-29T13:20:36.861817+00:00",
+      "last_success": "2026-11-29T13:20:36.861817+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-952cdb8ea3e764ffdb1a"
     },
     "SRC-95d69df5ac8c297ddf1a": {
       "availability": "available",
@@ -670,14 +692,14 @@
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-11-27T19:27:48.731876+00:00",
-      "last_success": "2026-11-27T19:27:48.731876+00:00",
+      "last_attempt": "2026-11-29T13:20:36.861817+00:00",
+      "last_success": "2026-11-29T13:20:36.861817+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-c8093dbe1ffe89b313e5",
       "supported_records": {
-        "WBFS-1724bbaec9d9": "2026-11-27T19:27:48.731876+00:00"
+        "WBFS-1724bbaec9d9": "2026-11-29T13:20:36.861817+00:00"
       }
     },
     "SRC-c81b5bdcf727ad328176": {
@@ -695,14 +717,14 @@
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-11-27T19:27:48.731876+00:00",
-      "last_success": "2026-11-27T19:27:48.731876+00:00",
+      "last_attempt": "2026-11-29T13:20:36.861817+00:00",
+      "last_success": "2026-11-29T13:20:36.861817+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-c899caa09075ad06cf7d",
       "supported_records": {
-        "WBFS-19b3f49fe9a5": "2026-11-27T19:27:48.731876+00:00"
+        "WBFS-19b3f49fe9a5": "2026-11-29T13:20:36.861817+00:00"
       }
     },
     "SRC-ca75f5526f39dc12f12e": {
@@ -890,7 +912,7 @@
     }
   },
   "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
-  "generated_at": "2026-11-29T03:02:07.155426+00:00",
+  "generated_at": "2026-11-29T13:20:36.861817+00:00",
   "pipeline_version": "0.3.0",
   "record_count": 0,
   "records": [],

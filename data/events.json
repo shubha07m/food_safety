@@ -1,8 +1,8 @@
 {
   "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
-  "generated_at": "2026-11-29T03:02:07.155426+00:00",
+  "generated_at": "2026-11-29T13:20:36.861817+00:00",
   "pipeline_version": "0.3.0",
-  "record_count": 37,
+  "record_count": 38,
   "records": [
     {
       "automatic_validation": null,
@@ -1342,11 +1342,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "9dd50354e7852b86cf8403a1954828cc8c4852829626c8c5059011e588b31b99",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T13:20:36.861817Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "2a1a0a4d8b6e2faa4afc26eb1785b970991a2bc69802b498b9f1af0c11dc7e32",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-27T19:27:48.731876Z",
-      "last_successful_evidence_check_at": "2026-11-27T19:27:48.731876Z",
+      "last_source_checked_at": "2026-11-29T13:20:36.861817Z",
+      "last_successful_evidence_check_at": "2026-11-29T13:20:36.861817Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -1366,7 +1372,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-09T23:11:25.626009Z",
       "record_scope": "area_operation",
-      "record_updated_at": "2026-11-27T19:27:48.731876Z",
+      "record_updated_at": "2026-11-29T13:20:36.861817Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "ডেকার্স লেন",
@@ -2061,11 +2067,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "9b9ef216cbee91970b73b686d3dc84636217f850ca87b1ec3bec1d702b137bbb",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T13:20:36.861817Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "60f0fc6d7a5c6d8280e4765fe60f7ef29a4e88f36d33dba9333f6845d44023fb",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-27T19:27:48.731876Z",
-      "last_successful_evidence_check_at": "2026-11-27T19:27:48.731876Z",
+      "last_source_checked_at": "2026-11-29T13:20:36.861817Z",
+      "last_successful_evidence_check_at": "2026-11-29T13:20:36.861817Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -2092,7 +2104,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-11T11:18:01.816017Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-11-27T19:27:48.731876Z",
+      "record_updated_at": "2026-11-29T13:20:36.861817Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "বাদুড়িয়া",
@@ -2803,11 +2815,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "d709fca1b4e54a89ffcc197c50abffd11f2bdcdce5e29d426b3c03cdbba4b627",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T13:20:36.861817Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "7e9b97978901ed0d9b6e24d623f306b203ee658427cad5a4b1760b8a7f4843de",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-27T19:27:48.731876Z",
-      "last_successful_evidence_check_at": "2026-11-27T19:27:48.731876Z",
+      "last_source_checked_at": "2026-11-29T13:20:36.861817Z",
+      "last_successful_evidence_check_at": "2026-11-29T13:20:36.861817Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -2834,7 +2852,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-11T04:37:44.799127Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-11-27T19:27:48.731876Z",
+      "record_updated_at": "2026-11-29T13:20:36.861817Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "ট্যাংরার",
@@ -11834,11 +11852,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "3d986f1586b4ac3aafea70e19b5143cb67debefc55ab5f3c9aec826fc590485f",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T13:20:36.861817Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "45eda57fd2774767da98e3453f43b87880d2db2da3954fccebeb571cd94b6060",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-29T03:02:07.155426Z",
-      "last_successful_evidence_check_at": "2026-11-29T03:02:07.155426Z",
+      "last_source_checked_at": "2026-11-29T13:20:36.861817Z",
+      "last_successful_evidence_check_at": "2026-11-29T13:20:36.861817Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -11864,7 +11888,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-10-24T18:47:05.103646Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-11-29T03:02:07.155426Z",
+      "record_updated_at": "2026-11-29T13:20:36.861817Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Salt Lake",
@@ -11921,11 +11945,11 @@
           "source_language": "en",
           "source_publisher": "The Times of India",
           "source_relationship": "unknown",
-          "source_revision_id": "0f87ec49ea9791dfa1c905c2d853b12379c27c528f1ee5b14f5d9024d965729e",
+          "source_revision_id": "f2b08d6a3c956c529d51b0ab461bd9aaa7748282c4f2abb1a712d8e70cf3a087",
           "source_title": "Salt Lake eateries shut after food safety raid | Kolkata News - The Times of India",
           "source_type": "news",
           "source_url": "https://timesofindia.indiatimes.com/city/kolkata/salt-lake-eateries-shut-after-food-safety-raid/articleshow/135176005.cms",
-          "text_sha256": "0f87ec49ea9791dfa1c905c2d853b12379c27c528f1ee5b14f5d9024d965729e",
+          "text_sha256": "f2b08d6a3c956c529d51b0ab461bd9aaa7748282c4f2abb1a712d8e70cf3a087",
           "tier": "B"
         }
       ],
@@ -18324,6 +18348,167 @@
       "verification_status": "SOURCE VERIFIED"
     },
     {
+      "automatic_validation": {
+        "extraction_evidence": {
+          "end": 303,
+          "match_method": "exact",
+          "original_quote": "দক্ষিণ ২৪ পরগনার কাকদ্বীপের বিভিন্ন দোকানে হানা EB ও খাদ্য দফতরের। নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ। বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ। ওই দোকান বন্ধ রাখার নির্দেশ দিয়েছে খাদ্য দফতর।",
+          "passage_id": "P011",
+          "source_revision_id": "7e9091b3f80057e1cc131906fdf6d66e1d14a09196497ef90fac972f5ad9b2e0",
+          "start": 88
+        },
+        "method": "source_grounded_candidate_v1",
+        "pipeline_version": "0.3.0",
+        "validated_at": "2026-11-29T13:20:36.861817Z"
+      },
+      "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
+      "derived_context": {
+        "action_category": "not reported",
+        "action_category_confidence": "unknown",
+        "action_category_method": null,
+        "action_category_reviewed": false,
+        "action_category_source": null,
+        "business_format": "unknown",
+        "business_format_confidence": "unknown",
+        "business_format_method": null,
+        "business_format_reviewed": false,
+        "business_format_source": null,
+        "derived_confidence": "unknown",
+        "derived_context_method": "Unknown; no contextual inference performed.",
+        "derived_context_sources": [],
+        "establishment_context": "unknown",
+        "establishment_context_confidence": "unknown",
+        "establishment_context_method": null,
+        "establishment_context_reviewed": false,
+        "establishment_context_source": null,
+        "latitude": null,
+        "location_method": null,
+        "location_precision": null,
+        "location_reviewed": false,
+        "location_source": null,
+        "longitude": null,
+        "menu_context": "unknown",
+        "menu_context_confidence": "unknown",
+        "menu_context_method": null,
+        "menu_context_reviewed": false,
+        "menu_context_source": null,
+        "normalized_area": null
+      },
+      "display_summary": "Source reports a source-reported food-safety event involving দোকান in কাকদ্বীপ.",
+      "establishment_id": null,
+      "event_id": "WBFS-b15eff69f486",
+      "evidence_support_status": "supported_as_of",
+      "extractor_id": "source_grounded_candidate",
+      "extractor_version": "1",
+      "first_published_at": "2026-11-29T13:20:36.861817Z",
+      "history": [
+        {
+          "at": "2026-11-29T13:20:36.861817Z",
+          "note": "Source-grounded LLM candidate auto-published after deterministic validation.",
+          "previous_record_sha256": null,
+          "status": "SOURCE VERIFIED"
+        }
+      ],
+      "is_fixture": false,
+      "last_source_checked_at": "2026-11-29T13:20:36.861817Z",
+      "last_successful_evidence_check_at": "2026-11-29T13:20:36.861817Z",
+      "llm": {
+        "fields_proposed": [
+          "area",
+          "establishment_name",
+          "reported_action",
+          "reported_authority",
+          "reported_observation"
+        ],
+        "llm_model": "gemini-3.5-flash-lite",
+        "llm_output_was_validated": true,
+        "llm_pipeline_version": "0.3.0",
+        "llm_provider": "gemini",
+        "llm_task": "structured source extraction",
+        "llm_task_version": "source_candidates_v2",
+        "llm_used": true,
+        "llm_used_at": "2026-11-29T13:20:45.499446Z",
+        "source_revision_id": "7e9091b3f80057e1cc131906fdf6d66e1d14a09196497ef90fac972f5ad9b2e0",
+        "validation_result": "passed"
+      },
+      "location_id": null,
+      "pipeline_version": "0.3.0",
+      "publication_status": "active",
+      "record_class": "inspection_evidence",
+      "record_created_at": "2026-11-29T13:20:36.861817Z",
+      "record_scope": "establishment_event",
+      "record_updated_at": "2026-11-29T13:20:36.861817Z",
+      "related_record_ids": [],
+      "reported_fact": {
+        "area": "কাকদ্বীপ",
+        "district": null,
+        "establishment_name": "দোকান",
+        "establishment_type": null,
+        "event_date": null,
+        "evidence": {
+          "area": {
+            "quote": "দক্ষিণ ২৪ পরগনার কাকদ্বীপের বিভিন্ন দোকানে হানা EB ও খাদ্য দফতরের। নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ। বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ। ওই দোকান বন্ধ রাখার নির্দেশ দিয়েছে খাদ্য দফতর।",
+            "source_url": "https://bengali.abplive.com/district/food-safety-and-eb-raid-in-south-24-pargana-kakdwip-moya-jaggery-shop-breaking-news-1200695"
+          },
+          "establishment_name": {
+            "quote": "দক্ষিণ ২৪ পরগনার কাকদ্বীপের বিভিন্ন দোকানে হানা EB ও খাদ্য দফতরের। নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ। বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ। ওই দোকান বন্ধ রাখার নির্দেশ দিয়েছে খাদ্য দফতর।",
+            "source_url": "https://bengali.abplive.com/district/food-safety-and-eb-raid-in-south-24-pargana-kakdwip-moya-jaggery-shop-breaking-news-1200695"
+          },
+          "reported_action": {
+            "quote": "দক্ষিণ ২৪ পরগনার কাকদ্বীপের বিভিন্ন দোকানে হানা EB ও খাদ্য দফতরের। নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ। বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ। ওই দোকান বন্ধ রাখার নির্দেশ দিয়েছে খাদ্য দফতর।",
+            "source_url": "https://bengali.abplive.com/district/food-safety-and-eb-raid-in-south-24-pargana-kakdwip-moya-jaggery-shop-breaking-news-1200695"
+          },
+          "reported_authority": {
+            "quote": "দক্ষিণ ২৪ পরগনার কাকদ্বীপের বিভিন্ন দোকানে হানা EB ও খাদ্য দফতরের। নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ। বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ। ওই দোকান বন্ধ রাখার নির্দেশ দিয়েছে খাদ্য দফতর।",
+            "source_url": "https://bengali.abplive.com/district/food-safety-and-eb-raid-in-south-24-pargana-kakdwip-moya-jaggery-shop-breaking-news-1200695"
+          },
+          "reported_observation": {
+            "quote": "দক্ষিণ ২৪ পরগনার কাকদ্বীপের বিভিন্ন দোকানে হানা EB ও খাদ্য দফতরের। নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ। বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ। ওই দোকান বন্ধ রাখার নির্দেশ দিয়েছে খাদ্য দফতর।",
+            "source_url": "https://bengali.abplive.com/district/food-safety-and-eb-raid-in-south-24-pargana-kakdwip-moya-jaggery-shop-breaking-news-1200695"
+          }
+        },
+        "formal_finding": null,
+        "legal_finding_status": "unknown",
+        "reported_action": "বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ",
+        "reported_authority": "EB ও খাদ্য দফতরের",
+        "reported_observation": "নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ",
+        "reported_quantity": null
+      },
+      "review": null,
+      "reviewed_associations": [],
+      "reviewer_hold": false,
+      "source_availability": "available",
+      "source_availability_reason": null,
+      "sources": [
+        {
+          "archive_url": null,
+          "evidence_context": "দক্ষিণ ২৪ পরগনার কাকদ্বীপের বিভিন্ন দোকানে হানা EB ও খাদ্য দফতরের। নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ। বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ। ওই দোকান বন্ধ রাখার নির্দেশ দিয়েছে খাদ্য দফতর।",
+          "evidence_language": "bn",
+          "evidence_locator": null,
+          "evidence_quote": "নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ",
+          "evidence_span_hash": "9b91f09b51576fbfa75ec9400e649775b168ff67c90c8f327738c55cd4047640",
+          "origin_source_id": null,
+          "retrieved_at": "2026-11-29T13:20:36.861817Z",
+          "source_date": "2026-11-29",
+          "source_id": "SRC-952cdb8ea3e764ffdb1a",
+          "source_language": "bn",
+          "source_publisher": "ABP Ananda",
+          "source_relationship": "unknown",
+          "source_revision_id": "07297fe4f69a255bbef8c51b7aa03f0cfc5b637348b82cff34622ca8a4bac2e4",
+          "source_title": "Food Safety: ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ, কাকদ্বীপের দোকানে হানা EB ও খাদ্য দফতরের",
+          "source_type": "news",
+          "source_url": "https://bengali.abplive.com/district/food-safety-and-eb-raid-in-south-24-pargana-kakdwip-moya-jaggery-shop-breaking-news-1200695",
+          "text_sha256": "07297fe4f69a255bbef8c51b7aa03f0cfc5b637348b82cff34622ca8a4bac2e4",
+          "tier": "B"
+        }
+      ],
+      "superseded_by": null,
+      "validator_id": "objective_source_grounding",
+      "validator_version": "2",
+      "verification_notes": "LLM-assisted candidate; objective source-grounding and publication checks passed. Source verification is not an independent finding of fact.",
+      "verification_status": "SOURCE VERIFIED"
+    },
+    {
       "automatic_validation": null,
       "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
       "derived_context": {
@@ -19704,11 +19889,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "b0bedb19cb77efe565b45bd9b036e3b8b3c28745597bb012980abf38f8f91aaf",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-11-29T13:20:36.861817Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "204f3a22089373f17a063fb759fcda7e280a2ce3cc27c8c035f435208a9f3ecd",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-29T03:02:07.155426Z",
-      "last_successful_evidence_check_at": "2026-11-29T03:02:07.155426Z",
+      "last_source_checked_at": "2026-11-29T13:20:36.861817Z",
+      "last_successful_evidence_check_at": "2026-11-29T13:20:36.861817Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -19734,7 +19925,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-11T16:27:14.451761Z",
       "record_scope": "district_operation",
-      "record_updated_at": "2026-11-29T03:02:07.155426Z",
+      "record_updated_at": "2026-11-29T13:20:36.861817Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "পূর্ব মেদিনীপুর",

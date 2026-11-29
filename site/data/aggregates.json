@@ -1,7 +1,7 @@
 {
   "actions": {
     "inspection / visit only": 25,
-    "not reported": 10,
+    "not reported": 11,
     "other": 2
   },
   "areas": {
@@ -26,15 +26,16 @@
     "South City Mall": 3,
     "Tangra": 1,
     "across the state": 1,
+    "কাকদ্বীপ": 1,
     "ট্যাংরার": 1,
     "ডেকার্স লেন": 1,
     "পূর্ব মেদিনীপুর": 1,
     "বাদুড়িয়া": 1,
     "শিয়ালদহ": 1
   },
-  "areas_count": 26,
+  "areas_count": 27,
   "business_formats": {
-    "unknown": 37
+    "unknown": 38
   },
   "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
   "coverage": {
@@ -42,8 +43,8 @@
     "cross_source": 0,
     "establishment_context": 27,
     "menu_context": 0,
-    "named_establishment": 24,
-    "reported_action": 22,
+    "named_establishment": 25,
+    "reported_action": 23,
     "reported_quantity": 6
   },
   "establishments": {
@@ -52,32 +53,33 @@
     "market / vendor": 3,
     "restaurant / eatery": 13,
     "sweet shop / bakery": 3,
-    "unknown": 10
+    "unknown": 11
   },
-  "establishments_count": 24,
-  "generated_at": "2026-11-29T03:02:07.155426+00:00",
+  "establishments_count": 25,
+  "generated_at": "2026-11-29T13:20:36.861817+00:00",
   "map_coverage": {
     "mapped_records": 22,
     "precision": {
       "city": 3,
       "neighborhood": 15,
-      "not mapped": 15,
+      "not mapped": 16,
       "street": 4
     }
   },
   "menus": {
-    "unknown": 37
+    "unknown": 38
   },
   "pipeline_version": "0.3.0",
   "publishers": {
+    "ABP Ananda": 1,
     "Business Today": 5,
     "Indian Express Bangla": 5,
     "The Times of India": 26,
     "UNI India": 1
   },
-  "record_count": 37,
+  "record_count": 38,
   "schema_version": "1.2.0",
-  "sources_count": 13,
+  "sources_count": 14,
   "timeline": {
     "2025-04-25": 1,
     "2026-09-02": 2,
@@ -87,10 +89,11 @@
     "2026-09-06": 9,
     "2026-09-07": 3,
     "2026-10-24": 1,
-    "2026-10-31": 1
+    "2026-10-31": 1,
+    "2026-11-29": 1
   },
-  "total": 37,
+  "total": 38,
   "verification": {
-    "SOURCE VERIFIED": 37
+    "SOURCE VERIFIED": 38
   }
 }
