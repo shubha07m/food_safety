@@ -1,6 +1,6 @@
 {
   "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
-  "generated_at": "2026-12-02T05:45:26.062503+00:00",
+  "generated_at": "2026-12-03T07:08:55.402490+00:00",
   "pipeline_version": "0.3.0",
   "record_count": 38,
   "records": [
@@ -2115,11 +2115,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "aca7c769d88ff77b370264316ecf2539926d770645d2f6abe57bbabe811aee75",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-03T07:08:55.402490Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "9491de4ff5582250e66ec8b4b5e640aaa4e114243094262cd900db4adef296a7",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-01T06:51:02.893837Z",
-      "last_successful_evidence_check_at": "2026-12-01T06:51:02.893837Z",
+      "last_source_checked_at": "2026-12-03T07:08:55.402490Z",
+      "last_successful_evidence_check_at": "2026-12-03T07:08:55.402490Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -2146,7 +2152,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-11T11:18:01.816017Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-01T06:51:02.893837Z",
+      "record_updated_at": "2026-12-03T07:08:55.402490Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "বাদুড়িয়া",
@@ -2875,11 +2881,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "9b2e30c3d601aff5b9feb06ccc6688f2f77918e3f1fb0cd6d59b685526cf3e25",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-03T07:08:55.402490Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "ce67edb2dae452baab2b7d6ade29ace8259e73ff3c2dce000d429524315dc0db",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-01T06:51:02.893837Z",
-      "last_successful_evidence_check_at": "2026-12-01T06:51:02.893837Z",
+      "last_source_checked_at": "2026-12-03T07:08:55.402490Z",
+      "last_successful_evidence_check_at": "2026-12-03T07:08:55.402490Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -2906,7 +2918,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-11T04:37:44.799127Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-01T06:51:02.893837Z",
+      "record_updated_at": "2026-12-03T07:08:55.402490Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "ট্যাংরার",
@@ -12062,11 +12074,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "b5d7aed13a098b18354c2b04885e3add30972e9e48899dba3cbc9ab428f33497",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-03T07:08:55.402490Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "b49e21102c74dbcc089ba247cbae80ba14adb4d8c5ddefbe80be42d44e561ba4",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-01T06:51:02.893837Z",
-      "last_successful_evidence_check_at": "2026-12-01T06:51:02.893837Z",
+      "last_source_checked_at": "2026-12-03T07:08:55.402490Z",
+      "last_successful_evidence_check_at": "2026-12-03T07:08:55.402490Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -12092,7 +12110,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-10-24T18:47:05.103646Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-01T06:51:02.893837Z",
+      "record_updated_at": "2026-12-03T07:08:55.402490Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Salt Lake",
@@ -12149,11 +12167,11 @@
           "source_language": "en",
           "source_publisher": "The Times of India",
           "source_relationship": "unknown",
-          "source_revision_id": "0f87ec49ea9791dfa1c905c2d853b12379c27c528f1ee5b14f5d9024d965729e",
+          "source_revision_id": "f2b08d6a3c956c529d51b0ab461bd9aaa7748282c4f2abb1a712d8e70cf3a087",
           "source_title": "Salt Lake eateries shut after food safety raid | Kolkata News - The Times of India",
           "source_type": "news",
           "source_url": "https://timesofindia.indiatimes.com/city/kolkata/salt-lake-eateries-shut-after-food-safety-raid/articleshow/135176005.cms",
-          "text_sha256": "0f87ec49ea9791dfa1c905c2d853b12379c27c528f1ee5b14f5d9024d965729e",
+          "text_sha256": "f2b08d6a3c956c529d51b0ab461bd9aaa7748282c4f2abb1a712d8e70cf3a087",
           "tier": "B"
         }
       ],
@@ -14340,11 +14358,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "cdc11660e9980e8eda7a13277cfe94c2cecbc746a9801b5dd379ca78bb16221f",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-03T07:08:55.402490Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "66df098c5255269d6fad94621daa98f69ad9d84b212b48bfc48035e3d79e7d0b",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-11-29T21:44:41.605112Z",
-      "last_successful_evidence_check_at": "2026-11-29T21:44:41.605112Z",
+      "last_source_checked_at": "2026-12-03T07:08:55.402490Z",
+      "last_successful_evidence_check_at": "2026-12-03T07:08:55.402490Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -14370,7 +14394,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-10-31T12:22:33.306824Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-11-29T21:44:41.605112Z",
+      "record_updated_at": "2026-12-03T07:08:55.402490Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "শিয়ালদহ",
@@ -20261,11 +20285,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "3cdba8f1d9d3e89ff9f0779e2858d98bf48054606640872010e09b4531ebc417",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-03T07:08:55.402490Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "cb299f37a42e1e3adaf946ce745e5584d7ad75b6607380a17a0384ac6025663f",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-01T06:51:02.893837Z",
-      "last_successful_evidence_check_at": "2026-12-01T06:51:02.893837Z",
+      "last_source_checked_at": "2026-12-03T07:08:55.402490Z",
+      "last_successful_evidence_check_at": "2026-12-03T07:08:55.402490Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -20291,7 +20321,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-11T16:27:14.451761Z",
       "record_scope": "district_operation",
-      "record_updated_at": "2026-12-01T06:51:02.893837Z",
+      "record_updated_at": "2026-12-03T07:08:55.402490Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "পূর্ব মেদিনীপুর",
