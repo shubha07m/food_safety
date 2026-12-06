@@ -1,6 +1,6 @@
 {
   "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
-  "generated_at": "2026-12-06T13:25:28.841923+00:00",
+  "generated_at": "2026-12-06T21:50:34.700496+00:00",
   "pipeline_version": "0.3.0",
   "record_count": 38,
   "records": [
@@ -666,11 +666,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "143999ebdb65075af2eb608d4b1ecd66b304aca81f708f2499d786ad5113a585",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "033d6e7f2ca0a26b90184ae4d745fddf19b118d90ab6bc8f07d531de8f9d47a6",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -690,7 +696,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -5111,11 +5117,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "81e0e97d4f32322f3ae10974321187d326d0828310e59190e24518f2db34e2a5",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "1f7950c35bb8095f008c369d8942bbc5aaade078e4525c2c014ae43b6c85c840",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -5135,7 +5147,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Sonarpur",
@@ -7092,11 +7104,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "3190e43260fabfb5472cce0145043cf79f62c2adecf3fcfb3adc371aedb6f584",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "6a9ceae163e0dc3a64aa64e99d8df75ab47ff512effeedc81b17d919926934dd",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -7116,7 +7134,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Kamalgazi",
@@ -7829,11 +7847,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "5f7bc21cd5f07bb150f30575e6d7451bbe45e314252f017a9d9223494a78c0ed",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "d2153a91b17e287a5bf237327e2764fd66f9489f14b791e44b5a220ff50f6681",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -7853,7 +7877,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Dacres Lane",
@@ -11276,11 +11300,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "f400d6ca505b96d3f42c74160d80a9ae76dd25c2af3bd47ed9c47e295a4fbfab",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "45a3745a7a96031be24f3fe7723ba05e1dea2b998e31ff9cc8ff7ad0ec5560ae",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -11300,7 +11330,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Dum Dum",
@@ -12344,11 +12374,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "8e52bfeb7d9641ff920a181dfe9b12cf3d9dbcd9e5a5304460676cd541f230fd",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "832e85bfc2ecd3133ecde6fe077a93db6d9b1c1951476e71005d281df0c407f5",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -12374,7 +12410,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-10-24T18:47:05.103646Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Salt Lake",
@@ -14411,11 +14447,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "f131158daed6cba70e951dd16022a1e24d3dfdee7cf4f91ed23ba23276cedd3b",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "0d85d767d6abd52a0c241ed2df023a87baca731ac7f31fca6fd5729aef433b97",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -14435,7 +14477,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Dacres Lane",
@@ -14694,11 +14736,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "0d4ffac6e729635b4e715da24fcc827b4d443964068ca6b591fb210680259d5a",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "fcedb825fe38f371818b27c1ed14c8e88a68eb23730ff56a14f19a0850cc1070",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -14724,7 +14772,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-10-31T12:22:33.306824Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "শিয়ালদহ",
@@ -16066,11 +16114,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "98b85b96142442422fa8daf9d59a1e402af8d189a6797367e546a39a926a8354",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "a7be84ba9b31ee6cfc092e48be7f690c141219ceabb629d8bbab8fb798887d7f",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -16090,7 +16144,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Jorabagan",
@@ -16821,11 +16875,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "83692d693225eb23835451338972d35823e8bb0cc2ce0da12e3cf330aeab4a85",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "485909b9cdd30dcd767a512af648cf68925b3bdbe3a648e9ecc18f681c342b1b",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -16845,7 +16905,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -17566,11 +17626,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "dc63785d2a72ec0b305d786c500dab9aa5f345898f2286c3a5b59e0ecc0ccb50",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "2692ef7b238edd57d73afe03eb5e0a02e9573f0298cd7f09f906187c55eb8f18",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -17590,7 +17656,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Dacres Lane",
@@ -19026,11 +19092,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "b56b11cd48dc697c3eaeb65b4ecb61480d188173412375ac25723eb3f765ffad",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "b5f2f690190606ecb347f628670344ae64cbee3a48f246c8fa48f4e16d531286",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -19050,7 +19122,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -19217,11 +19289,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "977f88f3297b6fa1aefa29f83b4f511a1e69225cac35ec7328aea409136ce816",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "f303a053721150879d305d6a1e7fd29fe4f0ecc2d6a0afb6242d5be019086ea7",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -19247,7 +19325,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-11-29T13:20:36.861817Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "কাকদ্বীপ",
@@ -19980,11 +20058,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "96a5e538e58a86a7818238bda45a71e0cfaf4ef0a0cdd9c6b07f6562d17802c3",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "c286f66f1475cec53d79eeb3994ad69e3739c64223c841d393c26d3b8bd8f295",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -20004,7 +20088,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -22191,11 +22275,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "374a56fba2661abbb2586c7b03359a4e0f8338455222617965084b3cc6097045",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "781da7ae309ee69e36c27cc98213c337a4d48152680751a21c4b9a6bd175dc03",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -22215,7 +22305,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -22936,11 +23026,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "82966f8945fd4151cc1eed064b28cc0aa03ec7f9059ef34b569f4480b843d931",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "3a1aca7489d22b996bfdacc09e9f8c3fd4903abb3fca5aeea410b75fae239a23",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -22960,7 +23056,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Dacres Lane",
@@ -25606,11 +25702,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "2a3ce5ce88cc6a57d817a25562659e3f742ad32e9d45f4cc2aedd075724e1b35",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-06T21:50:34.700496Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "8901e3ba3608386e2c060a64be79091262346fb1a019289df8bbcb0c87f95d08",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-06T03:13:45.400458Z",
-      "last_successful_evidence_check_at": "2026-12-06T03:13:45.400458Z",
+      "last_source_checked_at": "2026-12-06T21:50:34.700496Z",
+      "last_successful_evidence_check_at": "2026-12-06T21:50:34.700496Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -25630,7 +25732,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-06T03:13:45.400458Z",
+      "record_updated_at": "2026-12-06T21:50:34.700496Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Lake Market",
