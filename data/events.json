@@ -1,6 +1,6 @@
 {
   "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
-  "generated_at": "2026-12-19T18:22:42.280274+00:00",
+  "generated_at": "2026-12-19T22:59:59.708970+00:00",
   "pipeline_version": "0.3.0",
   "record_count": 38,
   "records": [
@@ -744,10 +744,16 @@
           "note": "Source access unavailable; historical support is not disproved.",
           "previous_record_sha256": "a1da5ac5d229e4cb0462f1d22f811ab329cd8fdd713089e1fdf5fd3822fb3141",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T22:59:59.708970Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "ca0bab695aa1d6bf0be1f3be650d4957f48403e32193e270cf24c5196665a7fe",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
+      "last_source_checked_at": "2026-12-19T22:59:59.708970Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [],
@@ -768,7 +774,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-19T14:07:02.950947Z",
+      "record_updated_at": "2026-12-19T22:59:59.708970Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -5579,10 +5585,16 @@
           "note": "Source access unavailable; historical support is not disproved.",
           "previous_record_sha256": "365877dfa484a393aabac715d798b6fce07cb42e48c5afa264b8de1553ffaac7",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T22:59:59.708970Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "2b0ca3a201c22a703418da474e46c54ceadc1bd05d5d4986f2a4e865bf3ea906",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
+      "last_source_checked_at": "2026-12-19T22:59:59.708970Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [],
@@ -5603,7 +5615,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-19T14:07:02.950947Z",
+      "record_updated_at": "2026-12-19T22:59:59.708970Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Sonarpur",
@@ -7710,10 +7722,16 @@
           "note": "Source access unavailable; historical support is not disproved.",
           "previous_record_sha256": "3007fb5d90d512291b52c0505e9485461a5cc78677925910e31c58abb17f6b36",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T22:59:59.708970Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "360124b53b1ef9e5c8187584ba3e9da8ebdcc8dfa266dcc48c47a78a34d8d587",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
+      "last_source_checked_at": "2026-12-19T22:59:59.708970Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [],
@@ -7734,7 +7752,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-19T14:07:02.950947Z",
+      "record_updated_at": "2026-12-19T22:59:59.708970Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Kamalgazi",
@@ -13430,10 +13448,16 @@
           "note": "Source access unavailable; historical support is not disproved.",
           "previous_record_sha256": "d1a3046e7487f96ea03e790aefc7f1bcb18c539aa8a6a29a71b91bc6acbc710a",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T22:59:59.708970Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "9fe1a53439b8a841ddccd4b9166d0d6be7a5c5a7ced387e3e9740a91c07653b9",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
+      "last_source_checked_at": "2026-12-19T22:59:59.708970Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [
@@ -13460,7 +13484,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-10-24T18:47:05.103646Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-19T14:07:02.950947Z",
+      "record_updated_at": "2026-12-19T22:59:59.708970Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Salt Lake",
@@ -16014,11 +16038,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "8424f3c48f3e9c864fc266c5ee2ee3b837d78ecdba240c97fc2c77a3a3c2583c",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T22:59:59.708970Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "162fa90c6e3d3d46dc0a5787e75f3dac338a220bc2a619d4438e56e1e0ba44ac",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
-      "last_successful_evidence_check_at": "2026-12-19T14:07:02.950947Z",
+      "last_source_checked_at": "2026-12-19T22:59:59.708970Z",
+      "last_successful_evidence_check_at": "2026-12-19T22:59:59.708970Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -16044,7 +16074,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-10-31T12:22:33.306824Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-19T14:07:02.950947Z",
+      "record_updated_at": "2026-12-19T22:59:59.708970Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "শিয়ালদহ",
@@ -18333,10 +18363,16 @@
           "note": "Source access unavailable; historical support is not disproved.",
           "previous_record_sha256": "6cd008a53abe7f5ed8a75317f3ec2d9ded67212a18c02c5ce88e0ff50ccbe284",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T22:59:59.708970Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "7a0b7294d7e6685e4550bfdf62244ef0b15a1f30288f027e2afd0e974f9829bd",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
+      "last_source_checked_at": "2026-12-19T22:59:59.708970Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [],
@@ -18357,7 +18393,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-19T14:07:02.950947Z",
+      "record_updated_at": "2026-12-19T22:59:59.708970Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -20742,10 +20778,16 @@
           "note": "Source access unavailable; historical support is not disproved.",
           "previous_record_sha256": "698efd1bce1d632b33eec2cccb0845fba35961eef6aea91129aaf95dc8e9f9ee",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T22:59:59.708970Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "5e89cd65357b32ee8e12a914a072c5b6261c83eff6da2905048a98a336c68a5f",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
+      "last_source_checked_at": "2026-12-19T22:59:59.708970Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [],
@@ -20766,7 +20808,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-19T14:07:02.950947Z",
+      "record_updated_at": "2026-12-19T22:59:59.708970Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -21005,11 +21047,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "f8ff789520d4608c99ee18643a4a188fc220477722467039c61d74c1377e9153",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T22:59:59.708970Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "b090745bf591c4c48a1a94d99ed9d82d069faeb644b1b63a895334fae8adc3dc",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
-      "last_successful_evidence_check_at": "2026-12-19T14:07:02.950947Z",
+      "last_source_checked_at": "2026-12-19T22:59:59.708970Z",
+      "last_successful_evidence_check_at": "2026-12-19T22:59:59.708970Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -21035,7 +21083,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-11-29T13:20:36.861817Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-19T14:07:02.950947Z",
+      "record_updated_at": "2026-12-19T22:59:59.708970Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "কাকদ্বীপ",
@@ -21092,11 +21140,11 @@
           "source_language": "bn",
           "source_publisher": "ABP Ananda",
           "source_relationship": "unknown",
-          "source_revision_id": "b9f3613c57260fa0c919460f48342c6eedcda6da43bbbefff03ecf8623ce8caf",
+          "source_revision_id": "becc575c6db7e9b1c5cb809dd7d56186b103a1468c19a47127955127ee42c228",
           "source_title": "Food Safety: ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ, কাকদ্বীপের দোকানে হানা EB ও খাদ্য দফতরের",
           "source_type": "news",
           "source_url": "https://bengali.abplive.com/district/food-safety-and-eb-raid-in-south-24-pargana-kakdwip-moya-jaggery-shop-breaking-news-1200695",
-          "text_sha256": "b9f3613c57260fa0c919460f48342c6eedcda6da43bbbefff03ecf8623ce8caf",
+          "text_sha256": "becc575c6db7e9b1c5cb809dd7d56186b103a1468c19a47127955127ee42c228",
           "tier": "B"
         }
       ],
@@ -21846,10 +21894,16 @@
           "note": "Source access unavailable; historical support is not disproved.",
           "previous_record_sha256": "dba288418b480cc73a80d33083f6592ba5d55afa0d65c3767cf6623a06132751",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T22:59:59.708970Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "300598f46b33a7bda6257f5b810c15522c6bf53c08ba121fbb81d104ab8774bb",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
+      "last_source_checked_at": "2026-12-19T22:59:59.708970Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [],
@@ -21870,7 +21924,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-19T14:07:02.950947Z",
+      "record_updated_at": "2026-12-19T22:59:59.708970Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -24255,10 +24309,16 @@
           "note": "Source access unavailable; historical support is not disproved.",
           "previous_record_sha256": "896184149ae585eb54282aef743a9229b54d234c7cb2c063ce22dab770ecf96c",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T22:59:59.708970Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "7fc24b280dd725efa527711e0b7ba50e5efdb67ff73073c3ca49289330deeac0",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
+      "last_source_checked_at": "2026-12-19T22:59:59.708970Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [],
@@ -24279,7 +24339,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-19T14:07:02.950947Z",
+      "record_updated_at": "2026-12-19T22:59:59.708970Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
