@@ -1,6 +1,6 @@
 {
   "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
-  "generated_at": "2026-12-19T07:51:38.717691+00:00",
+  "generated_at": "2026-12-19T14:07:02.950947+00:00",
   "pipeline_version": "0.3.0",
   "record_count": 38,
   "records": [
@@ -738,10 +738,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "5278ff85cd52b7a682c81519774a22289b6940b37a9626b3a5eef676d962ff9f",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T14:07:02.950947Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "a1da5ac5d229e4cb0462f1d22f811ab329cd8fdd713089e1fdf5fd3822fb3141",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T01:15:43.633265Z",
+      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [],
@@ -758,11 +764,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-19T01:15:43.633265Z",
+      "record_updated_at": "2026-12-19T14:07:02.950947Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -808,8 +814,8 @@
       },
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -836,7 +842,7 @@
       "superseded_by": null,
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
@@ -5561,10 +5567,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "463e3bbbbefc3fe85b23968b52e8a55d3a331bb976afec7e780fd2dd27ce8b62",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T14:07:02.950947Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "365877dfa484a393aabac715d798b6fce07cb42e48c5afa264b8de1553ffaac7",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T01:15:43.633265Z",
+      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [],
@@ -5581,11 +5593,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-19T01:15:43.633265Z",
+      "record_updated_at": "2026-12-19T14:07:02.950947Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Sonarpur",
@@ -5623,8 +5635,8 @@
       },
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -5651,7 +5663,7 @@
       "superseded_by": null,
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
@@ -7674,10 +7686,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "1decb5d537609ec6087d437c281027c437352c4ce3b94de8c318ec1d978f1b81",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T14:07:02.950947Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "3007fb5d90d512291b52c0505e9485461a5cc78677925910e31c58abb17f6b36",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T01:15:43.633265Z",
+      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [],
@@ -7694,11 +7712,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-19T01:15:43.633265Z",
+      "record_updated_at": "2026-12-19T14:07:02.950947Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Kamalgazi",
@@ -7736,8 +7754,8 @@
       },
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -7764,7 +7782,7 @@
       "superseded_by": null,
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
@@ -13376,10 +13394,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "ccc93c5a4d13fa78e7ba39d98a80333a6ff1d145eccbc563b59dce86a6fd81e3",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T14:07:02.950947Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "d1a3046e7487f96ea03e790aefc7f1bcb18c539aa8a6a29a71b91bc6acbc710a",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T01:15:43.633265Z",
+      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [
@@ -13402,11 +13426,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-10-24T18:47:05.103646Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-19T01:15:43.633265Z",
+      "record_updated_at": "2026-12-19T14:07:02.950947Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Salt Lake",
@@ -13446,8 +13470,8 @@
       "review": null,
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -13474,7 +13498,7 @@
       "superseded_by": null,
       "validator_id": "objective_source_grounding",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
@@ -15948,11 +15972,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "c859cb78e332069386f8b5c3e2317d814cb4db658c1fab45a1f5a2c29ac55fad",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T14:07:02.950947Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "8424f3c48f3e9c864fc266c5ee2ee3b837d78ecdba240c97fc2c77a3a3c2583c",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T01:15:43.633265Z",
-      "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
+      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
+      "last_successful_evidence_check_at": "2026-12-19T14:07:02.950947Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -15978,7 +16008,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-10-31T12:22:33.306824Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-19T01:15:43.633265Z",
+      "record_updated_at": "2026-12-19T14:07:02.950947Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "শিয়ালদহ",
@@ -18255,10 +18285,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "3af5d822c05a2792c26e70dc5f5d485964b7e54a6b6a181b1c342aee61b61414",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T14:07:02.950947Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "6cd008a53abe7f5ed8a75317f3ec2d9ded67212a18c02c5ce88e0ff50ccbe284",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T01:15:43.633265Z",
+      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [],
@@ -18275,11 +18311,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-19T01:15:43.633265Z",
+      "record_updated_at": "2026-12-19T14:07:02.950947Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -18325,8 +18361,8 @@
       },
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -18353,7 +18389,7 @@
       "superseded_by": null,
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
@@ -20658,10 +20694,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "b9f40a972c788f7645113e9e8f9b6364d56e03272e0b074359752d3dc9bcd95c",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T14:07:02.950947Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "698efd1bce1d632b33eec2cccb0845fba35961eef6aea91129aaf95dc8e9f9ee",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T01:15:43.633265Z",
+      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [],
@@ -20678,11 +20720,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-19T01:15:43.633265Z",
+      "record_updated_at": "2026-12-19T14:07:02.950947Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -20728,8 +20770,8 @@
       },
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -20756,7 +20798,7 @@
       "superseded_by": null,
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
@@ -20915,11 +20957,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "7f42ca0118a5a7894d270ee0fd32d1dc324d16b8282e9ece4b5abfda4ae13ae8",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T14:07:02.950947Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "f8ff789520d4608c99ee18643a4a188fc220477722467039c61d74c1377e9153",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T01:15:43.633265Z",
-      "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
+      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
+      "last_successful_evidence_check_at": "2026-12-19T14:07:02.950947Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -20945,7 +20993,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-11-29T13:20:36.861817Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-19T01:15:43.633265Z",
+      "record_updated_at": "2026-12-19T14:07:02.950947Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "কাকদ্বীপ",
@@ -21750,10 +21798,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "1591f4fd1c92e1143b0e21c3ecd7ce718f4ea834ca5958334be07a1752693b8f",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T14:07:02.950947Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "dba288418b480cc73a80d33083f6592ba5d55afa0d65c3767cf6623a06132751",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T01:15:43.633265Z",
+      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [],
@@ -21770,11 +21824,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-19T01:15:43.633265Z",
+      "record_updated_at": "2026-12-19T14:07:02.950947Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -21820,8 +21874,8 @@
       },
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -21848,7 +21902,7 @@
       "superseded_by": null,
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
@@ -24147,10 +24201,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "c010421fae4367da0f41af9c72cda5e807a8427948ef3c0070aacafcd2013467",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-19T14:07:02.950947Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "896184149ae585eb54282aef743a9229b54d234c7cb2c063ce22dab770ecf96c",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-19T01:15:43.633265Z",
+      "last_source_checked_at": "2026-12-19T14:07:02.950947Z",
       "last_successful_evidence_check_at": "2026-12-19T01:15:43.633265Z",
       "llm": {
         "fields_proposed": [],
@@ -24167,11 +24227,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-19T01:15:43.633265Z",
+      "record_updated_at": "2026-12-19T14:07:02.950947Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Park Street",
@@ -24217,8 +24277,8 @@
       },
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -24245,7 +24305,7 @@
       "superseded_by": null,
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
