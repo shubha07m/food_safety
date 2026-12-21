@@ -1,6 +1,6 @@
 {
   "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
-  "generated_at": "2026-12-20T21:33:10.605588+00:00",
+  "generated_at": "2026-12-21T01:14:22.235107+00:00",
   "pipeline_version": "0.3.0",
   "record_count": 38,
   "records": [
@@ -4021,10 +4021,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "8504b97b1bf2450f615f749fcc70555a2f02813ff53be39f2c36d2a2427971a5",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-21T01:14:22.235107Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "962d036a2ad92f92b4654d8ab3d457351f69774cce7ead02373bbe05300f3522",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-18T20:30:31.540596Z",
+      "last_source_checked_at": "2026-12-21T01:14:22.235107Z",
       "last_successful_evidence_check_at": "2026-12-18T20:30:31.540596Z",
       "llm": {
         "fields_proposed": [],
@@ -4041,11 +4047,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-18T20:30:31.540596Z",
+      "record_updated_at": "2026-12-21T01:14:22.235107Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "South City Mall",
@@ -4083,8 +4089,8 @@
       },
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -4111,7 +4117,7 @@
       "superseded_by": null,
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
@@ -4770,10 +4776,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "20e09d67c1ca1ab5f04327b682f7794c95ad683fb7b0fe7e08b205daf5445b52",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-21T01:14:22.235107Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "39baf489e0ac1266f2370a7394263ddd78d8f5b9704a699362e06c335173ca90",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-18T20:30:31.540596Z",
+      "last_source_checked_at": "2026-12-21T01:14:22.235107Z",
       "last_successful_evidence_check_at": "2026-12-18T20:30:31.540596Z",
       "llm": {
         "fields_proposed": [],
@@ -4790,11 +4802,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-18T20:30:31.540596Z",
+      "record_updated_at": "2026-12-21T01:14:22.235107Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "South City Mall",
@@ -4832,8 +4844,8 @@
       },
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -4860,7 +4872,7 @@
       "superseded_by": null,
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
@@ -6280,11 +6292,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "99f73f90333ec97977b6401b34f155f52b6c6cfbd553dfed42efc9074a0f3a9a",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-21T01:14:22.235107Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "4d40442578d00b183cd9bdc77080922255bb5abffaa5c5ac3fde8fe9a411fd68",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-20T17:17:50.249662Z",
-      "last_successful_evidence_check_at": "2026-12-20T17:17:50.249662Z",
+      "last_source_checked_at": "2026-12-21T01:14:22.235107Z",
+      "last_successful_evidence_check_at": "2026-12-21T01:14:22.235107Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -6304,7 +6322,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-20T17:17:50.249662Z",
+      "record_updated_at": "2026-12-21T01:14:22.235107Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Hooghly",
@@ -6941,11 +6959,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "a7467ac43d16b83342490d84978020401639e196048dfc515d093fbae92c4010",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-21T01:14:22.235107Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "caf11f2bc327d07936ab035549dd6127bf38d9399ed49e7d35990c50316c6204",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-20T17:17:50.249662Z",
-      "last_successful_evidence_check_at": "2026-12-20T17:17:50.249662Z",
+      "last_source_checked_at": "2026-12-21T01:14:22.235107Z",
+      "last_successful_evidence_check_at": "2026-12-21T01:14:22.235107Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -6965,7 +6989,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-20T17:17:50.249662Z",
+      "record_updated_at": "2026-12-21T01:14:22.235107Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "East Midnapore",
@@ -9354,11 +9378,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "706c56b3744e92188e379e0c9876b8e2e3740cf6f6604b5423c0c06a93ea56d1",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-21T01:14:22.235107Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "9d062498e801f645d2cc1f071910fcf640730fe5d0713b14adb67216b7389b8e",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-20T17:17:50.249662Z",
-      "last_successful_evidence_check_at": "2026-12-20T17:17:50.249662Z",
+      "last_source_checked_at": "2026-12-21T01:14:22.235107Z",
+      "last_successful_evidence_check_at": "2026-12-21T01:14:22.235107Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -9384,7 +9414,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-13T11:48:42.474489Z",
       "record_scope": "statewide_operation",
-      "record_updated_at": "2026-12-20T17:17:50.249662Z",
+      "record_updated_at": "2026-12-21T01:14:22.235107Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "across the state",
@@ -10105,10 +10135,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "1367590ec3267b46dd477dee7b447a075b24f800d9b11ab323fd909cb9f14aee",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-21T01:14:22.235107Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "2a4de30ffb300c059f4894ef4024179366ee279b9725b1fb0079f98788e67808",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-18T20:30:31.540596Z",
+      "last_source_checked_at": "2026-12-21T01:14:22.235107Z",
       "last_successful_evidence_check_at": "2026-12-18T20:30:31.540596Z",
       "llm": {
         "fields_proposed": [],
@@ -10125,11 +10161,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-18T20:30:31.540596Z",
+      "record_updated_at": "2026-12-21T01:14:22.235107Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Kolkata",
@@ -10171,8 +10207,8 @@
       },
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -10199,7 +10235,7 @@
       "superseded_by": null,
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
@@ -10774,11 +10810,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "08ff9f1c3c3dc144ab52adf284a5971e9e86c5b15ee42edae15651900bbfa56b",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-21T01:14:22.235107Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "fe58619f8bab58d0cd34cabbfb4302c8980eb211da0ebf4251441b1915c3b09c",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-20T17:17:50.249662Z",
-      "last_successful_evidence_check_at": "2026-12-20T17:17:50.249662Z",
+      "last_source_checked_at": "2026-12-21T01:14:22.235107Z",
+      "last_successful_evidence_check_at": "2026-12-21T01:14:22.235107Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -10798,7 +10840,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-20T17:17:50.249662Z",
+      "record_updated_at": "2026-12-21T01:14:22.235107Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Shaktigarh",
@@ -11513,10 +11555,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "3e7932e6fb7c6d64d624686f2caa589de1f9662bbe1a336e07bebf9e3c9978a8",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-21T01:14:22.235107Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "f71ab23d460ece34b0cf095af88e9d1b2f684a8a47b3099c4b880de7e4bccbf6",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-18T20:30:31.540596Z",
+      "last_source_checked_at": "2026-12-21T01:14:22.235107Z",
       "last_successful_evidence_check_at": "2026-12-18T20:30:31.540596Z",
       "llm": {
         "fields_proposed": [],
@@ -11533,11 +11581,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-18T20:30:31.540596Z",
+      "record_updated_at": "2026-12-21T01:14:22.235107Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Kolkata",
@@ -11579,8 +11627,8 @@
       },
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -11607,7 +11655,7 @@
       "superseded_by": null,
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
@@ -13081,10 +13129,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "b48edd2bf5c982d2d8dee7e1842c4df990b2d4cd54796ce771a1ef8317f971f1",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-21T01:14:22.235107Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "610d780d709632c278700cd749e1d2420ddeb960c5906bffadeffd6eb1e24e60",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-18T20:30:31.540596Z",
+      "last_source_checked_at": "2026-12-21T01:14:22.235107Z",
       "last_successful_evidence_check_at": "2026-12-18T20:30:31.540596Z",
       "llm": {
         "fields_proposed": [],
@@ -13101,11 +13155,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-18T20:30:31.540596Z",
+      "record_updated_at": "2026-12-21T01:14:22.235107Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Kolkata",
@@ -13147,8 +13201,8 @@
       },
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -13175,7 +13229,7 @@
       "superseded_by": null,
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
@@ -14229,11 +14283,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "ed8e5f741893234dbb50ad57b8c7bd2f0989620d6eecff6235a69f6658a90a0b",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-21T01:14:22.235107Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "4c022f729b94445e5185aa79ee4370f0af6202ae0b0e93e8076a95377edcec68",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-20T17:17:50.249662Z",
-      "last_successful_evidence_check_at": "2026-12-20T17:17:50.249662Z",
+      "last_source_checked_at": "2026-12-21T01:14:22.235107Z",
+      "last_successful_evidence_check_at": "2026-12-21T01:14:22.235107Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -14253,7 +14313,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-20T17:17:50.249662Z",
+      "record_updated_at": "2026-12-21T01:14:22.235107Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Digha",
@@ -14972,10 +15032,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "24a6ef8ea7a91e9cac590ebd83b3b64ae80758ad5a3e46f700164e3fbf885cf5",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-21T01:14:22.235107Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "4e52755ae6d9637a92a763b587e1c59fde7ab647c190b1b2790f24901f1d4fcc",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-18T20:30:31.540596Z",
+      "last_source_checked_at": "2026-12-21T01:14:22.235107Z",
       "last_successful_evidence_check_at": "2026-12-18T20:30:31.540596Z",
       "llm": {
         "fields_proposed": [],
@@ -14992,11 +15058,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-18T20:30:31.540596Z",
+      "record_updated_at": "2026-12-21T01:14:22.235107Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Bentinck Street and Waterloo Street",
@@ -15038,8 +15104,8 @@
       },
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -15066,7 +15132,7 @@
       "superseded_by": null,
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
@@ -16849,11 +16915,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "b178d25bdbd12f1ddcbcf4b2ae44aeafa676a08ca4f6b164affd6722a3239f67",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-21T01:14:22.235107Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "789132def313cfcad13512b97b186737f86f1cde1f4b7eef6388098208094503",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-20T17:17:50.249662Z",
-      "last_successful_evidence_check_at": "2026-12-20T17:17:50.249662Z",
+      "last_source_checked_at": "2026-12-21T01:14:22.235107Z",
+      "last_successful_evidence_check_at": "2026-12-21T01:14:22.235107Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -16873,7 +16945,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-20T17:17:50.249662Z",
+      "record_updated_at": "2026-12-21T01:14:22.235107Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Baduria",
@@ -20101,10 +20173,16 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "c1a315e14e49a16c5e2f865995e6055576b4c60f2724b56a76f378123e5ea28f",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-21T01:14:22.235107Z",
+          "note": "Source access unavailable; historical support is not disproved.",
+          "previous_record_sha256": "8fec3bfbebe9c7a9c31a72b6ef5af4536dcb171a3e970a372f7bb896c01cf4a9",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-18T20:30:31.540596Z",
+      "last_source_checked_at": "2026-12-21T01:14:22.235107Z",
       "last_successful_evidence_check_at": "2026-12-18T20:30:31.540596Z",
       "llm": {
         "fields_proposed": [],
@@ -20121,11 +20199,11 @@
       },
       "location_id": null,
       "pipeline_version": "0.3.0",
-      "publication_status": "active",
+      "publication_status": "active_with_warning",
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-18T20:30:31.540596Z",
+      "record_updated_at": "2026-12-21T01:14:22.235107Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "South City Mall",
@@ -20163,8 +20241,8 @@
       },
       "reviewed_associations": [],
       "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
+      "source_availability": "unavailable",
+      "source_availability_reason": "http_403",
       "sources": [
         {
           "archive_url": null,
@@ -20191,7 +20269,7 @@
       "superseded_by": null,
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
+      "verification_notes": "Source access unavailable; historical support is not disproved.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
