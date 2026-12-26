@@ -1,6 +1,6 @@
 {
   "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
-  "generated_at": "2026-12-26T05:48:39.055851+00:00",
+  "generated_at": "2026-12-26T12:57:20.853603+00:00",
   "pipeline_version": "0.3.0",
   "record_count": 38,
   "records": [
@@ -16794,11 +16794,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "00c03dae369599e24c55d3d0fb6b8b5d7c5d5b385390d60b52f3dc4eef8b564a",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-26T12:57:20.853603Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "b333d00f57f3e5955e4220a1109d8836432c5d20542bd1c2b30fc28209f35d03",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-25T23:57:58.460435Z",
-      "last_successful_evidence_check_at": "2026-12-25T23:57:58.460435Z",
+      "last_source_checked_at": "2026-12-26T12:57:20.853603Z",
+      "last_successful_evidence_check_at": "2026-12-26T12:57:20.853603Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -16824,7 +16830,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-10-31T12:22:33.306824Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-25T23:57:58.460435Z",
+      "record_updated_at": "2026-12-26T12:57:20.853603Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "শিয়ালদহ",
@@ -22037,11 +22043,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "1766195a64835ceaf4f80888a800767dbcdb5030e6bea62a752129d38b1791b3",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-26T12:57:20.853603Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "5c33d6e8cedd1b290b09085f2a2135a3d34477a60e91abf26b36c36ac6a468d3",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-25T23:57:58.460435Z",
-      "last_successful_evidence_check_at": "2026-12-25T23:57:58.460435Z",
+      "last_source_checked_at": "2026-12-26T12:57:20.853603Z",
+      "last_successful_evidence_check_at": "2026-12-26T12:57:20.853603Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -22067,7 +22079,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-11-29T13:20:36.861817Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-25T23:57:58.460435Z",
+      "record_updated_at": "2026-12-26T12:57:20.853603Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "কাকদ্বীপ",
