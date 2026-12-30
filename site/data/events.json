@@ -1,6 +1,6 @@
 {
   "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
-  "generated_at": "2026-12-30T11:50:29.905140+00:00",
+  "generated_at": "2026-12-30T23:29:39.347265+00:00",
   "pipeline_version": "0.3.0",
   "record_count": 38,
   "records": [
@@ -1702,11 +1702,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "68ed908fe61ccc76ee1ea32ca02421413832ba5c5c668611d44f9dd8e32165ee",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-30T23:29:39.347265Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "9aeb2ac04b204a6bd93be22a15adf709cc597ce89bff8ef8aed8af932e3d2ae4",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-30T02:40:35.171588Z",
-      "last_successful_evidence_check_at": "2026-12-30T02:40:35.171588Z",
+      "last_source_checked_at": "2026-12-30T23:29:39.347265Z",
+      "last_successful_evidence_check_at": "2026-12-30T23:29:39.347265Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -1726,7 +1732,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-09T23:11:25.626009Z",
       "record_scope": "area_operation",
-      "record_updated_at": "2026-12-30T02:40:35.171588Z",
+      "record_updated_at": "2026-12-30T23:29:39.347265Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "ডেকার্স লেন",
@@ -2619,11 +2625,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "f680dc1925b71ddc8c0ec104cb1d7d1572e559acb8d3a3b7be4d357679e5f07a",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-30T23:29:39.347265Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "f14eefb7e87e5980bbbcbe2164cba90a3055e8a10c1c7e9c41974e0590a6e394",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-30T02:40:35.171588Z",
-      "last_successful_evidence_check_at": "2026-12-30T02:40:35.171588Z",
+      "last_source_checked_at": "2026-12-30T23:29:39.347265Z",
+      "last_successful_evidence_check_at": "2026-12-30T23:29:39.347265Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -2650,7 +2662,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-11T11:18:01.816017Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-30T02:40:35.171588Z",
+      "record_updated_at": "2026-12-30T23:29:39.347265Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "বাদুড়িয়া",
@@ -6700,11 +6712,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "d494761a8b21835ed6df7d5bfc3b504cff4d6f0a7e76a47a5f51bb1371dad83a",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-30T23:29:39.347265Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "2530bd035335cdff28b176b3d661290673eb0cf2136eeb13986e0353e81c9238",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-28T06:18:33.873007Z",
-      "last_successful_evidence_check_at": "2026-12-28T06:18:33.873007Z",
+      "last_source_checked_at": "2026-12-30T23:29:39.347265Z",
+      "last_successful_evidence_check_at": "2026-12-30T23:29:39.347265Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -6724,7 +6742,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-28T06:18:33.873007Z",
+      "record_updated_at": "2026-12-30T23:29:39.347265Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Hooghly",
@@ -7391,11 +7409,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "82318445432c17502cea371656f59d1dab89ada4bbf97af1cb8f223c40f04c73",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-30T23:29:39.347265Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "32b229637ebfb32c69c3d985ed5ee965e3afabd8e4f5b2efed78d543f863ea8a",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-28T06:18:33.873007Z",
-      "last_successful_evidence_check_at": "2026-12-28T06:18:33.873007Z",
+      "last_source_checked_at": "2026-12-30T23:29:39.347265Z",
+      "last_successful_evidence_check_at": "2026-12-30T23:29:39.347265Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -7415,7 +7439,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-28T06:18:33.873007Z",
+      "record_updated_at": "2026-12-30T23:29:39.347265Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "East Midnapore",
@@ -9966,11 +9990,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "b1b89978e0f4761cae4636c78261a967fb0ac19ecaf3796818177c3aa3a1a6ac",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-30T23:29:39.347265Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "50c6707d2cee3c1609b7f49851811e5a05a5046478fb57f1925d7d5c688944a6",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-30T02:40:35.171588Z",
-      "last_successful_evidence_check_at": "2026-12-30T02:40:35.171588Z",
+      "last_source_checked_at": "2026-12-30T23:29:39.347265Z",
+      "last_successful_evidence_check_at": "2026-12-30T23:29:39.347265Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -9996,7 +10026,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-13T11:48:42.474489Z",
       "record_scope": "statewide_operation",
-      "record_updated_at": "2026-12-30T02:40:35.171588Z",
+      "record_updated_at": "2026-12-30T23:29:39.347265Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "across the state",
@@ -11452,11 +11482,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "efb97addfd992a9116bf0e21d9f29cc4eedfa458ffaa40416e681a05434206af",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-30T23:29:39.347265Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "44789082255b6374786adc3e863b1c7fb297de757e0e14f59e7216f4de385f81",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-28T06:18:33.873007Z",
-      "last_successful_evidence_check_at": "2026-12-28T06:18:33.873007Z",
+      "last_source_checked_at": "2026-12-30T23:29:39.347265Z",
+      "last_successful_evidence_check_at": "2026-12-30T23:29:39.347265Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -11476,7 +11512,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-28T06:18:33.873007Z",
+      "record_updated_at": "2026-12-30T23:29:39.347265Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Shaktigarh",
@@ -15075,11 +15111,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "4e44f87f626b4de1b315345bfcb6dc15ca8f906888ae463dcbf8538aece2c066",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-30T23:29:39.347265Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "1c1a274f331a4cc587848eb82ad938f1f73f9c89c844baeb064a7d27c7085ef0",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-28T06:18:33.873007Z",
-      "last_successful_evidence_check_at": "2026-12-28T06:18:33.873007Z",
+      "last_source_checked_at": "2026-12-30T23:29:39.347265Z",
+      "last_successful_evidence_check_at": "2026-12-30T23:29:39.347265Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -15099,7 +15141,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-28T06:18:33.873007Z",
+      "record_updated_at": "2026-12-30T23:29:39.347265Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Digha",
@@ -17893,11 +17935,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "ca7ad7100dd6316e78cf627be6e16a726c6b9bcf174ec84e67d4d79d8f082762",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-30T23:29:39.347265Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "14a7bb4b652acaab80e58f60de4c600a34b217f49e370c8df570bde5bf063f63",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-28T06:18:33.873007Z",
-      "last_successful_evidence_check_at": "2026-12-28T06:18:33.873007Z",
+      "last_source_checked_at": "2026-12-30T23:29:39.347265Z",
+      "last_successful_evidence_check_at": "2026-12-30T23:29:39.347265Z",
       "llm": {
         "fields_proposed": [],
         "llm_model": null,
@@ -17917,7 +17965,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-09-07T21:12:32.942437Z",
       "record_scope": "unknown",
-      "record_updated_at": "2026-12-28T06:18:33.873007Z",
+      "record_updated_at": "2026-12-30T23:29:39.347265Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "Baduria",
