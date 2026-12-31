@@ -1,8 +1,8 @@
 {
   "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
-  "generated_at": "2026-12-30T23:29:39.347265+00:00",
+  "generated_at": "2026-12-31T01:01:38.586152+00:00",
   "pipeline_version": "0.3.0",
-  "record_count": 38,
+  "record_count": 37,
   "records": [
     {
       "automatic_validation": null,
@@ -17226,11 +17226,17 @@
           "note": "Supporting source context revalidated; original evidence retained.",
           "previous_record_sha256": "47dd473017cbcdfb44827d881a594caf8506f02f5202d522a8128e3512a4ac50",
           "status": "SOURCE VERIFIED"
+        },
+        {
+          "at": "2026-12-31T01:01:38.586152Z",
+          "note": "Supporting source context revalidated; original evidence retained.",
+          "previous_record_sha256": "0a10a75189394282fe9e480a3f9a9d5870961b97be331670babaafd9a016cb3b",
+          "status": "SOURCE VERIFIED"
         }
       ],
       "is_fixture": false,
-      "last_source_checked_at": "2026-12-30T11:50:29.905140Z",
-      "last_successful_evidence_check_at": "2026-12-30T11:50:29.905140Z",
+      "last_source_checked_at": "2026-12-31T01:01:38.586152Z",
+      "last_successful_evidence_check_at": "2026-12-31T01:01:38.586152Z",
       "llm": {
         "fields_proposed": [
           "area",
@@ -17256,7 +17262,7 @@
       "record_class": "inspection_evidence",
       "record_created_at": "2026-10-31T12:22:33.306824Z",
       "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-30T11:50:29.905140Z",
+      "record_updated_at": "2026-12-31T01:01:38.586152Z",
       "related_record_ids": [],
       "reported_fact": {
         "area": "শিয়ালদহ",
@@ -22317,377 +22323,6 @@
       "validator_id": "field_evidence_validation",
       "validator_version": "2",
       "verification_notes": "Source access unavailable; historical support is not disproved.",
-      "verification_status": "SOURCE VERIFIED"
-    },
-    {
-      "automatic_validation": {
-        "extraction_evidence": {
-          "end": 303,
-          "match_method": "exact",
-          "original_quote": "দক্ষিণ ২৪ পরগনার কাকদ্বীপের বিভিন্ন দোকানে হানা EB ও খাদ্য দফতরের। নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ। বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ। ওই দোকান বন্ধ রাখার নির্দেশ দিয়েছে খাদ্য দফতর।",
-          "passage_id": "P011",
-          "source_revision_id": "7e9091b3f80057e1cc131906fdf6d66e1d14a09196497ef90fac972f5ad9b2e0",
-          "start": 88
-        },
-        "method": "source_grounded_candidate_v1",
-        "pipeline_version": "0.3.0",
-        "validated_at": "2026-11-29T13:20:36.861817Z"
-      },
-      "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
-      "derived_context": {
-        "action_category": "not reported",
-        "action_category_confidence": "unknown",
-        "action_category_method": null,
-        "action_category_reviewed": false,
-        "action_category_source": null,
-        "business_format": "unknown",
-        "business_format_confidence": "unknown",
-        "business_format_method": null,
-        "business_format_reviewed": false,
-        "business_format_source": null,
-        "derived_confidence": "unknown",
-        "derived_context_method": "Unknown; no contextual inference performed.",
-        "derived_context_sources": [],
-        "establishment_context": "unknown",
-        "establishment_context_confidence": "unknown",
-        "establishment_context_method": null,
-        "establishment_context_reviewed": false,
-        "establishment_context_source": null,
-        "latitude": null,
-        "location_method": null,
-        "location_precision": null,
-        "location_reviewed": false,
-        "location_source": null,
-        "longitude": null,
-        "menu_context": "unknown",
-        "menu_context_confidence": "unknown",
-        "menu_context_method": null,
-        "menu_context_reviewed": false,
-        "menu_context_source": null,
-        "normalized_area": null
-      },
-      "display_summary": "Source reports a source-reported food-safety event involving দোকান in কাকদ্বীপ.",
-      "establishment_id": null,
-      "event_id": "WBFS-b15eff69f486",
-      "evidence_support_status": "supported_as_of",
-      "extractor_id": "source_grounded_candidate",
-      "extractor_version": "1",
-      "first_published_at": "2026-11-29T13:20:36.861817Z",
-      "history": [
-        {
-          "at": "2026-11-29T13:20:36.861817Z",
-          "note": "Source-grounded LLM candidate auto-published after deterministic validation.",
-          "previous_record_sha256": null,
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-11-29T21:44:41.605112Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "cdc5e24c3f37eac19f360306129d7c0c5413ceeb7604e88bf282ad13bca349cc",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-11-30T15:22:09.412482Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "b95ebcc5efa20830e1262c56106b179f3604549bd74959799626f0705669dfa1",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-04T16:57:55.944738Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "aca99776d3273470527c223e35301b484dea561e69ebd0fbd500063de836f743",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-05T10:39:23.813711Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "dc9ab06195bd7be2221365f41d470390914c7e8795ac4f58688445b13fa9e4ae",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-06T03:13:45.400458Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "977f88f3297b6fa1aefa29f83b4f511a1e69225cac35ec7328aea409136ce816",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-06T21:50:34.700496Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "f303a053721150879d305d6a1e7fd29fe4f0ecc2d6a0afb6242d5be019086ea7",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-07T15:12:23.117333Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "ea0ea1976b51392f03fd67036e5f8020dd463b38b216c836d6231e3b2ed3cd05",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-08T18:16:25.060691Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "5d080b0e437810bbc032c2d0c1707afeafcad0a948fc2c3d1a7d765fdf437e9a",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-11T18:06:24.625996Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "6b7484fd90c04a31e18ccf9f302560cef333f7991ca56f492b432d43149fab4a",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-13T01:59:35.874790Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "36e881c345befc72565c0b390f75df2dd25a1e76cbe66a12c869411b3bde4296",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-14T06:24:50.821824Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "e17ce3b512096fea268da71f8736f28c2f1196513f908c96a38c10f273739403",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-16T02:16:39.373244Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "207b2ec52afcb98e409e064519d14833dfbf9e0272d0a21896a436e2978066c3",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-16T22:11:32.764122Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "339b97d1c9bc77dc14b10d5a7659f027e77a0ff3d33d7fbab399a40a634ee683",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-17T10:56:31.712856Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "911577d6639a9416d2671cf4b5d344b319f3603be6e1d5096ab2e2ccbf72d6e6",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-17T22:00:55.972467Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "ccfcb75ae717d674f959d519f90f85051dcb809d78490cf1a335efcb46a8e510",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-19T01:15:43.633265Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "7f42ca0118a5a7894d270ee0fd32d1dc324d16b8282e9ece4b5abfda4ae13ae8",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-19T14:07:02.950947Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "f8ff789520d4608c99ee18643a4a188fc220477722467039c61d74c1377e9153",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-19T22:59:59.708970Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "b090745bf591c4c48a1a94d99ed9d82d069faeb644b1b63a895334fae8adc3dc",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-20T12:07:21.026994Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "d485ccf37de472e7bda6b4c0126d6d12e1a970eafb9b2a3e58cdee783242eb23",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-20T21:33:10.605588Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "2defa8dff50649eaa0bf962690215178435456f2e2b3976720135e42695af018",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-22T08:50:34.210274Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "115dffeb5bd9af24ef677848ce26f4a8754c0ff6938588e397358f92e112e06f",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-22T23:01:45.058352Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "dfb3c0d114d3350da65a3beb306679dacee2aab21ac74df16e4b05b95a2ae059",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-23T13:42:15.923507Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "488548e0d997101e66a0bc7b97c7f057cc15ddc6fd4bd006a1cd405a294c16fa",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-24T00:17:35.660507Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "8fb80919132f15e3d7573e96ca986403d97b069cd3a0c9475b2a7c5a0f668bc8",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-24T13:53:17.151142Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "794da5e9a8e6323897cfc13ee3327d3bd2997839e6f3335616342fa5eaa306dc",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-25T00:12:37.275010Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "a8f64e28c9bace2617471939f58cafb03228fe0e8a5a14781c855e897e853767",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-25T13:40:50.115970Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "2cd322dbc55f5a3ad0fd0ffb3514ddb7fb85e7820125cd6ecd888983f9652ac7",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-25T23:57:58.460435Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "1766195a64835ceaf4f80888a800767dbcdb5030e6bea62a752129d38b1791b3",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-26T12:57:20.853603Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "5c33d6e8cedd1b290b09085f2a2135a3d34477a60e91abf26b36c36ac6a468d3",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-26T23:39:00.947477Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "17a7d9c9ae42959e5992aca21cda021de0b31034d9301e1c833fddd7ee97d016",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-27T13:09:08.392173Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "5993c24198f3c2354beb2b20993df85aeb04af2f1e9ae9a886e392c93c27d118",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-27T23:48:42.261117Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "fb211eef143d7215aec3b0b66ec1aeb1460713dd97b0020480876387e8084a45",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-29T02:56:47.260924Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "b22e94f630d2b6fc345d77241eb884b10e97433960e9dbcad5b447bc0b6e0ee3",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-29T21:11:22.952755Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "9a3997360b296d7ffe0aa571475f4540ce4aaee0779b717a6cec6b27da8bc069",
-          "status": "SOURCE VERIFIED"
-        },
-        {
-          "at": "2026-12-30T11:50:29.905140Z",
-          "note": "Supporting source context revalidated; original evidence retained.",
-          "previous_record_sha256": "ea521e47bd2f9a0ff4bb8497d489d68186dd7c9ad08a49cbfbd15e0414f1a829",
-          "status": "SOURCE VERIFIED"
-        }
-      ],
-      "is_fixture": false,
-      "last_source_checked_at": "2026-12-30T11:50:29.905140Z",
-      "last_successful_evidence_check_at": "2026-12-30T11:50:29.905140Z",
-      "llm": {
-        "fields_proposed": [
-          "area",
-          "establishment_name",
-          "reported_action",
-          "reported_authority",
-          "reported_observation"
-        ],
-        "llm_model": "gemini-3.5-flash-lite",
-        "llm_output_was_validated": true,
-        "llm_pipeline_version": "0.3.0",
-        "llm_provider": "gemini",
-        "llm_task": "structured source extraction",
-        "llm_task_version": "source_candidates_v2",
-        "llm_used": true,
-        "llm_used_at": "2026-11-29T13:20:45.499446Z",
-        "source_revision_id": "7e9091b3f80057e1cc131906fdf6d66e1d14a09196497ef90fac972f5ad9b2e0",
-        "validation_result": "passed"
-      },
-      "location_id": null,
-      "pipeline_version": "0.3.0",
-      "publication_status": "active",
-      "record_class": "inspection_evidence",
-      "record_created_at": "2026-11-29T13:20:36.861817Z",
-      "record_scope": "establishment_event",
-      "record_updated_at": "2026-12-30T11:50:29.905140Z",
-      "related_record_ids": [],
-      "reported_fact": {
-        "area": "কাকদ্বীপ",
-        "district": null,
-        "establishment_name": "দোকান",
-        "establishment_type": null,
-        "event_date": null,
-        "evidence": {
-          "area": {
-            "quote": "দক্ষিণ ২৪ পরগনার কাকদ্বীপের বিভিন্ন দোকানে হানা EB ও খাদ্য দফতরের। নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ। বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ। ওই দোকান বন্ধ রাখার নির্দেশ দিয়েছে খাদ্য দফতর।",
-            "source_url": "https://bengali.abplive.com/district/food-safety-and-eb-raid-in-south-24-pargana-kakdwip-moya-jaggery-shop-breaking-news-1200695"
-          },
-          "establishment_name": {
-            "quote": "দক্ষিণ ২৪ পরগনার কাকদ্বীপের বিভিন্ন দোকানে হানা EB ও খাদ্য দফতরের। নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ। বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ। ওই দোকান বন্ধ রাখার নির্দেশ দিয়েছে খাদ্য দফতর।",
-            "source_url": "https://bengali.abplive.com/district/food-safety-and-eb-raid-in-south-24-pargana-kakdwip-moya-jaggery-shop-breaking-news-1200695"
-          },
-          "reported_action": {
-            "quote": "দক্ষিণ ২৪ পরগনার কাকদ্বীপের বিভিন্ন দোকানে হানা EB ও খাদ্য দফতরের। নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ। বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ। ওই দোকান বন্ধ রাখার নির্দেশ দিয়েছে খাদ্য দফতর।",
-            "source_url": "https://bengali.abplive.com/district/food-safety-and-eb-raid-in-south-24-pargana-kakdwip-moya-jaggery-shop-breaking-news-1200695"
-          },
-          "reported_authority": {
-            "quote": "দক্ষিণ ২৪ পরগনার কাকদ্বীপের বিভিন্ন দোকানে হানা EB ও খাদ্য দফতরের। নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ। বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ। ওই দোকান বন্ধ রাখার নির্দেশ দিয়েছে খাদ্য দফতর।",
-            "source_url": "https://bengali.abplive.com/district/food-safety-and-eb-raid-in-south-24-pargana-kakdwip-moya-jaggery-shop-breaking-news-1200695"
-          },
-          "reported_observation": {
-            "quote": "দক্ষিণ ২৪ পরগনার কাকদ্বীপের বিভিন্ন দোকানে হানা EB ও খাদ্য দফতরের। নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ। বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ। ওই দোকান বন্ধ রাখার নির্দেশ দিয়েছে খাদ্য দফতর।",
-            "source_url": "https://bengali.abplive.com/district/food-safety-and-eb-raid-in-south-24-pargana-kakdwip-moya-jaggery-shop-breaking-news-1200695"
-          }
-        },
-        "formal_finding": null,
-        "legal_finding_status": "unknown",
-        "reported_action": "বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ",
-        "reported_authority": "EB ও খাদ্য দফতরের",
-        "reported_observation": "নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ",
-        "reported_quantity": null
-      },
-      "review": null,
-      "reviewed_associations": [],
-      "reviewer_hold": false,
-      "source_availability": "available",
-      "source_availability_reason": null,
-      "sources": [
-        {
-          "archive_url": null,
-          "evidence_context": "দক্ষিণ ২৪ পরগনার কাকদ্বীপের বিভিন্ন দোকানে হানা EB ও খাদ্য দফতরের। নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ। বাজেয়াপ্ত ভেজাল গুড় ও মোয়া তৈরির অন্যান্য উপকরণ। ওই দোকান বন্ধ রাখার নির্দেশ দিয়েছে খাদ্য দফতর।",
-          "evidence_language": "bn",
-          "evidence_locator": null,
-          "evidence_quote": "নলেন গুড়ের বদলে ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ",
-          "evidence_span_hash": "9b91f09b51576fbfa75ec9400e649775b168ff67c90c8f327738c55cd4047640",
-          "origin_source_id": null,
-          "retrieved_at": "2026-11-29T13:20:36.861817Z",
-          "source_date": "2026-11-29",
-          "source_id": "SRC-952cdb8ea3e764ffdb1a",
-          "source_language": "bn",
-          "source_publisher": "ABP Ananda",
-          "source_relationship": "unknown",
-          "source_revision_id": "a39f1fd05d5bef2e3238de52d64dad515f754162d1dcc2ecf2004db19463f4bf",
-          "source_title": "Food Safety: ভেজাল গুড় দিয়ে মোয়া তৈরির অভিযোগ, কাকদ্বীপের দোকানে হানা EB ও খাদ্য দফতরের",
-          "source_type": "news",
-          "source_url": "https://bengali.abplive.com/district/food-safety-and-eb-raid-in-south-24-pargana-kakdwip-moya-jaggery-shop-breaking-news-1200695",
-          "text_sha256": "a39f1fd05d5bef2e3238de52d64dad515f754162d1dcc2ecf2004db19463f4bf",
-          "tier": "B"
-        }
-      ],
-      "superseded_by": null,
-      "validator_id": "objective_source_grounding",
-      "validator_version": "2",
-      "verification_notes": "Supporting source context revalidated; original evidence retained.",
       "verification_status": "SOURCE VERIFIED"
     },
     {
