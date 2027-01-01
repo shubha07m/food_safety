@@ -20,8 +20,8 @@ def test_shared_effective_location_contract():
         assert {k: result[k] for k in case["expected"]} == case["expected"], case["label"]
 
 
-def test_edition_location_atomic_override_and_year_boundary():
-    p = next(p for p in load_config(ROOT).published if p.edition).model_dump(mode="json")
+def test_edition_location_atomic_override_and_year_boundary(edition_puja):
+    p = edition_puja.model_dump(mode="json")
     assert effective_location(p, 2026)["directions_eligible"]
     assert not effective_location(p, 2027)["map_eligible"]
     p["edition"]["location"] = None
@@ -57,18 +57,27 @@ def test_profile_evidence_and_programme_limits():
             EditionLocation.model_validate(location | patch)
 
 
-def test_food_uses_edition_anchor(monkeypatch):
+@pytest.mark.parametrize(
+    "at, expected",
+    [
+        ("2025-12-31T23:59:59+00:00", []),
+        ("2026-12-31T23:59:59+00:00", [("fixture-current", 51.501, 0)]),
+        ("2027-01-01T00:00:00+00:00", []),
+        ("2030-01-01T00:00:00+00:00", []),
+    ],
+)
+def test_food_uses_edition_anchor(monkeypatch, edition_puja, puja_clock, at, expected):
     from food_safety.food_pois import pipeline
 
-    p = next(p for p in load_config(ROOT).published if p.edition)
-    moved = p.model_copy(deep=True)
-    moved.edition.location.latitude += 0.001
+    puja_clock(at)
     monkeypatch.setattr(
-        "food_safety.puja.pipeline.load_config", lambda root: SimpleNamespace(published=[moved])
+        "food_safety.puja.pipeline.load_config",
+        lambda root: SimpleNamespace(published=[edition_puja]),
     )
-    result = pipeline.regional_pandals(ROOT, p.region_id)
-    assert result[0].latitude == moved.edition.location.latitude
-    assert result[0].latitude != moved.latitude
+    result = pipeline.regional_pandals(ROOT, edition_puja.region_id)
+    assert [(p.pandal_id, p.latitude, p.longitude) for p in result] == expected
+    assert edition_puja.latitude == 51.5  # Stable/historical anchor never rewritten.
+    assert edition_puja.edition.location.latitude == 51.501
 
 
 def campaign(tmp_path, monkeypatch, html="<main><p>Fixture Durga Puja in London</p></main>"):

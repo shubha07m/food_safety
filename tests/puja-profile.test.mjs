@@ -5,7 +5,8 @@ import { effectiveLocation, publicationLabel } from '../site/puja-location.mjs';
 import { profileView, renderProfile } from '../site/puja-profile.mjs';
 import { pandalMarkers } from '../site/map-host.mjs';
 import { nearestPujas, directionsURL } from '../site/global-puja.mjs';
-import { combineFood } from '../site/nearby-food.mjs';
+import { combineFood, publicFood } from '../site/nearby-food.mjs';
+import { parsePlaces, searchPandals } from '../site/puja.mjs';
 const year = new Date().getUTCFullYear();
 test('shared static/operator effective location contract',()=>{
   for(const c of JSON.parse(readFileSync('tests/fixtures/puja_locations.json','utf8'))) {
@@ -16,6 +17,36 @@ test('shared static/operator effective location contract',()=>{
 const loc = {venue:'Reviewed Hall',address:'1 Fixture Street',latitude:51.5,longitude:0,coordinate_source:'https://example.org/venue',coordinate_precision:'venue'};
 const evidence = {source_url:'https://example.org',source_title:'Organizer',publisher:'Fixture',quote:'Fixture Durga Puja'};
 const p = {pandal_id:'fixture',name:'Fixture Puja',region_id:'london',city:'London',...loc,sources:[evidence],edition:{year,confirmed:true,venue_reviewed:true,location:loc,start_date:`${year}-10-17`,timezone:'Europe/London'}};
+for (const [at, current, expectedIDs] of [
+  ['2025-12-31T23:59:59Z', false, ['pandal-legacy']],
+  ['2026-12-31T23:59:59Z', true, ['pandal-fixture', 'pandal-legacy']],
+  ['2027-01-01T00:00:00Z', false, ['pandal-legacy']],
+  ['2030-01-01T00:00:00Z', false, ['pandal-legacy']],
+]) test(`annual identity survives ${at}; proximity uses only eligible anchors`, t => {
+  t.mock.timers.enable({apis:['Date'],now:new Date(at)});
+  const annual = {...p,area:'Fixture area',edition:{...p.edition,year:2026,start_date:'2026-10-17'}};
+  const records = [annual, {...annual,pandal_id:'legacy',edition:null},
+    {...annual,pandal_id:'withheld',edition:{...annual.edition,location:null}},
+    {...annual,pandal_id:'unlocated',edition:null,latitude:null,longitude:null}];
+  const before = JSON.stringify(records);
+  const parsed = parsePlaces({schema_version:'places-1',association_semantics:'historical_discovery_not_current_proximity',
+    pandals:[],restaurants:[],associations:[]},{records});
+  assert.equal(searchPandals(parsed.index,'Fixture Puja').length,4);
+  assert.deepEqual(pandalMarkers(records).map(m=>m.id),expectedIDs);
+  assert.deepEqual(nearestPujas(records,{latitude:51.5,longitude:0}).map(r=>`pandal-${r.pandal.pandal_id}`),expectedIDs);
+  assert.equal(!!directionsURL(annual),current);
+  assert.equal(directionsURL(records[1]),null);
+  const osm={schema_version:'food-osm-1',license:'ODbL-1.0',attribution_url:'https://www.openstreetmap.org/copyright',
+    snapshot_id:'fixture',pois:[{poi_id:'osm:node:1',provider:'osm',osm_type:'node',osm_id:1,
+      source_url:'https://www.openstreetmap.org/node/1',latitude:51.5,longitude:0,name:'Fixture Cafe',category:'cafe'}],
+    coverage:[{pandal_id:'fixture',status:'snapshot',radius_m:600,anchor_key:'51.5000000,0.0000000'}],
+    associations:[{pandal_id:'fixture',poi_id:'osm:node:1',provider:'osm',source_snapshot:'fixture',distance_m:0}]};
+  const food=combineFood(parsed,osm,{schema_version:'food-provider-1',provider:'osm'});
+  assert.equal(publicFood(food,annual).named_public_count,current?1:0);
+  assert.equal(food.osmCoverage.has('fixture'),current);
+  assert.equal(profileView(annual,{label:'London'}).dates !== null,current);
+  assert.equal(JSON.stringify(records),before);
+});
 test('two derived tiers never promote a fetch or unsupported date/venue',()=>{
   assert.match(publicationLabel({...p,edition:null}),/^Source-listed/);
   assert.match(publicationLabel({...p,edition:{...p.edition,location:null}}),/event confirmed/);

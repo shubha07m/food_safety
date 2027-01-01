@@ -2,6 +2,7 @@ import json
 import shutil
 from pathlib import Path
 
+import pytest
 import yaml
 
 from food_safety.documents import freeze_document
@@ -160,28 +161,64 @@ def test_refresh_due_guard_cache_receipts_and_daily_cap(tmp_path):
     assert refresh(tmp_path, at + timedelta(hours=26), fetcher, model)["status"] == "not_due"
 
 
-def test_catalog_search_records_need_no_coordinates_and_stats_match(tmp_path):
-    public = build_public(ROOT)
-    assert public["coverage"]["map_ready_count"] == sum(
-        r["latitude"] is not None for r in public["records"]
-    )
-    assert public["coverage"]["catalog_count"] == len(public["records"])
+@pytest.mark.parametrize(
+    "at, mapped",
+    [
+        ("2025-12-31T23:59:59+00:00", 1),  # Future annual anchor is withheld.
+        ("2026-12-31T23:59:59+00:00", 2),
+        ("2027-01-01T00:00:00+00:00", 1),
+        ("2030-01-01T00:00:00+00:00", 1),
+    ],
+)
+def test_catalog_search_records_need_no_coordinates_and_stats_match(
+    tmp_path, edition_puja, puja_clock, at, mapped
+):
+    puja_clock(at)
+    raw = edition_puja.model_dump(mode="json")
+    records = [
+        raw,
+        raw | {"pandal_id": "fixture-legacy", "edition": None},
+        raw
+        | {"pandal_id": "fixture-unlocated", "edition": None, "latitude": None, "longitude": None},
+        raw | {"pandal_id": "fixture-withheld", "edition": raw["edition"] | {"location": None}},
+    ]
+    config = Config.model_validate({"published": records})
+    (tmp_path / "config").mkdir()
+    (tmp_path / "config/puja.yml").write_text(config.model_dump_json())
+    public = build_public(tmp_path)
+    assert public["coverage"]["map_ready_count"] == mapped
+    assert sum(r["latitude"] is not None for r in public["records"]) == 3
+    assert public["coverage"]["catalog_count"] == len(public["records"]) == 4
+    assert {r["pandal_id"]: r for r in public["records"]} == {
+        r.pandal_id: r.model_dump(mode="json") for r in config.published
+    }
     assert any(r["latitude"] is None and r["sources"] for r in public["records"])
     assert public["coverage"]["featured_count"] <= 6
     assert all(r["name"] != "Puja Name" for r in public["records"])
+    for path in ("data/pandals.json", "site/data/pandals.json"):
+        assert json.loads((tmp_path / path).read_text()) == public
+
+
+def test_catalog_rollover_retains_all_canonical_identities_and_evidence(tmp_path, puja_clock):
+    shutil.copytree(ROOT / "config", tmp_path / "config")
+    expected = {r.pandal_id: r.model_dump(mode="json") for r in load_config(tmp_path).published}
+    for at in (
+        "2026-12-31T23:59:59+00:00",
+        "2027-01-01T00:00:00+00:00",
+        "2030-01-01T00:00:00+00:00",
+    ):
+        puja_clock(at)
+        public = build_public(tmp_path)
+        assert {r["pandal_id"]: r for r in public["records"]} == expected
 
 
 def test_curated_coordinate_subset_drives_places_zones_without_duplicate_config():
     from food_safety.places.geometry import plan
     from food_safety.places.pipeline import load_config as load_places_config
 
-    public = build_public(ROOT)
+    records = load_config(ROOT).published
     places = load_places_config(ROOT)
-    mapped = {
-        r["pandal_id"]
-        for r in public["records"]
-        if r["latitude"] is not None and r["region_id"] == "kolkata"
-    }
+    mapped = {r.pandal_id for r in records if r.latitude is not None and r.region_id == "kolkata"}
     assert {p.pandal_id for p in places.pandals if p.enabled} == mapped
     zones = plan(places)
     assert {pandal_id for zone in zones for pandal_id in zone.pandal_ids} == mapped
