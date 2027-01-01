@@ -64,6 +64,73 @@ def no_live_model_credentials(monkeypatch):
 
 
 @pytest.fixture
+def puja_clock(monkeypatch):
+    """Opt-in clock for the effective-anchor contract, not a suite-wide time freeze."""
+    from food_safety.puja import location
+
+    class Clock:
+        instant = datetime(2026, 12, 31, 23, 59, 59, tzinfo=UTC)
+
+        @classmethod
+        def now(cls, tz):
+            return cls.instant.astimezone(tz)
+
+    def set_time(instant):
+        Clock.instant = datetime.fromisoformat(instant)
+        assert Clock.instant.tzinfo is not None
+
+    monkeypatch.setattr(location, "datetime", Clock)
+    return set_time
+
+
+@pytest.fixture
+def edition_puja():
+    """Validated synthetic identity with a reviewed move; no live catalog dependency."""
+    from food_safety.puja.models import PandalRecord
+
+    evidence = dict(
+        source_url=URL,
+        source_title="Fixture organizer",
+        publisher="Fixture",
+        quote="Fixture Puja at New Hall, 17–18 October 2026.",
+    )
+    anchor = dict(latitude=51.5, longitude=0, coordinate_source=URL, coordinate_precision="venue")
+    return PandalRecord.model_validate(
+        dict(
+            pandal_id="fixture-current",
+            name="Fixture Puja",
+            area="Fixture area",
+            city="London",
+            region_id="london",
+            country_code="GB",
+            admin1="England",
+            organizer="Fixture organizer",
+            venue="Old Hall",
+            address="1 Old Street",
+            sources=[evidence],
+            last_verified_at=AT,
+            **anchor,
+            edition=dict(
+                year=2026,
+                confirmed=True,
+                venue_reviewed=True,
+                timezone="Europe/London",
+                start_date="2026-10-17",
+                end_date="2026-10-18",
+                reviewed_at=AT,
+                evidence=[evidence],
+                location=dict(
+                    **(anchor | {"latitude": 51.501}),
+                    venue="New Hall",
+                    address="2 New Street",
+                    evidence=[evidence],
+                ),
+            ),
+        )
+    )
+
+
+@pytest.fixture
 def fixture_html():
     return (Path(__file__).parent / "fixtures/inspection.html").read_text()
 
