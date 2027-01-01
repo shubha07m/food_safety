@@ -25,6 +25,45 @@
         "WBFS-8af55124c368": "2026-10-16T00:23:03.496943+00:00"
       }
     },
+    "SRC-11858eef5e2173b96537": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-24T14:50:37.674634+00:00",
+      "last_success": "2026-11-24T14:50:37.674634+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-11858eef5e2173b96537",
+      "supported_records": {
+        "WBFS-7ce19a0b2d10": "2026-11-23T02:43:53.017245+00:00"
+      }
+    },
+    "SRC-1296b20e3b23fc752e54": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-10-19T04:37:25.817288+00:00",
+      "last_success": "2026-10-19T04:37:25.817288+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-1296b20e3b23fc752e54"
+    },
+    "SRC-1347e2c5ca6ae809cf01": {
+      "availability": "unavailable",
+      "failures": 7,
+      "first_failure": "2026-12-19T14:07:02.950947+00:00",
+      "last_attempt": "2026-12-26T23:39:00.947477+00:00",
+      "last_success": "2026-12-19T01:15:43.633265+00:00",
+      "next_retry": "2027-01-02T23:39:00.947477+00:00",
+      "reason": "http_403",
+      "review_due": true,
+      "source_id": "SRC-1347e2c5ca6ae809cf01",
+      "supported_records": {
+        "WBFS-512c7579c504": "2026-12-19T01:15:43.633265+00:00"
+      }
+    },
     "SRC-1594b5e50579bf3c8e34": {
       "availability": "available",
       "failures": 0,
@@ -40,15 +79,26 @@
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-17T12:10:46.969224+00:00",
-      "last_success": "2026-10-17T12:10:46.969224+00:00",
+      "last_attempt": "2026-10-29T12:56:37.268966+00:00",
+      "last_success": "2026-10-29T12:56:37.268966+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-15e0ca4c8a5c08ff93cf",
       "supported_records": {
-        "WBFS-5d8f54ec5d53": "2026-10-17T12:10:46.969224+00:00"
+        "WBFS-5d8f54ec5d53": "2026-10-28T16:37:25.056729+00:00"
       }
+    },
+    "SRC-1a377378c417e167b6f1": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-12-22T08:50:34.210274+00:00",
+      "last_success": "2026-12-22T08:50:34.210274+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-1a377378c417e167b6f1"
     },
     "SRC-1e6bcfb4e06ad042beed": {
       "availability": "available",
@@ -60,6 +110,17 @@
       "reason": null,
       "review_due": false,
       "source_id": "SRC-1e6bcfb4e06ad042beed"
+    },
+    "SRC-1e71fd2d76f0c9ec698d": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-10-31T12:22:33.306824+00:00",
+      "last_success": "2026-10-31T12:22:33.306824+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-1e71fd2d76f0c9ec698d"
     },
     "SRC-2558823ea88447502f30": {
       "availability": "available",
@@ -76,8 +137,8 @@
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-17T12:10:46.969224+00:00",
-      "last_success": "2026-10-17T12:10:46.969224+00:00",
+      "last_attempt": "2026-10-18T04:28:59.667940+00:00",
+      "last_success": "2026-10-18T04:28:59.667940+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
@@ -87,8 +148,8 @@
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-17T06:54:55.823719+00:00",
-      "last_success": "2026-10-17T06:54:55.823719+00:00",
+      "last_attempt": "2026-10-17T18:29:21.676337+00:00",
+      "last_success": "2026-10-17T18:29:21.676337+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
@@ -97,24 +158,49 @@
         "WBFS-c9718b94add9": "2026-10-17T06:54:55.823719+00:00"
       }
     },
-    "SRC-2dc72771eb00cd4f5f55": {
+    "SRC-29a4e672ac357db771be": {
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-17T00:27:40.383598+00:00",
-      "last_success": "2026-10-17T00:27:40.383598+00:00",
+      "last_attempt": "2026-11-02T15:44:15.726697+00:00",
+      "last_success": "2026-11-02T15:44:15.726697+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
+      "source_id": "SRC-29a4e672ac357db771be"
+    },
+    "SRC-2a44c4bc86d363409d41": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-12-31T09:21:54.591462+00:00",
+      "last_success": "2026-12-31T09:21:54.591462+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-2a44c4bc86d363409d41",
+      "supported_records": {
+        "WBFS-6e2bfddd8138": "2026-12-31T09:21:54.591462+00:00"
+      }
+    },
+    "SRC-2dc72771eb00cd4f5f55": {
+      "availability": "unavailable",
+      "failures": 8,
+      "first_failure": "2026-12-19T14:07:02.950947+00:00",
+      "last_attempt": "2026-12-26T23:39:00.947477+00:00",
+      "last_success": "2026-12-19T01:15:43.633265+00:00",
+      "next_retry": "2027-01-02T23:39:00.947477+00:00",
+      "reason": "http_403",
+      "review_due": true,
       "source_id": "SRC-2dc72771eb00cd4f5f55",
       "supported_records": {
-        "WBFS-13cb858f9dfe": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-1e3ff92096f4": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-2a87be3b1aee": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-8f5630c1ed44": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-acec95474b4d": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-b370cb24cd67": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-c33c2b4318e1": "2026-10-17T00:27:40.383598+00:00"
+        "WBFS-13cb858f9dfe": "2026-12-19T01:15:43.633265+00:00",
+        "WBFS-1e3ff92096f4": "2026-12-19T01:15:43.633265+00:00",
+        "WBFS-2a87be3b1aee": "2026-12-19T01:15:43.633265+00:00",
+        "WBFS-8f5630c1ed44": "2026-12-19T01:15:43.633265+00:00",
+        "WBFS-acec95474b4d": "2026-12-19T01:15:43.633265+00:00",
+        "WBFS-b370cb24cd67": "2026-12-19T01:15:43.633265+00:00",
+        "WBFS-c33c2b4318e1": "2026-12-19T01:15:43.633265+00:00"
       }
     },
     "SRC-2e412a1322faf9bf8750": {
@@ -126,6 +212,28 @@
       "reason": "content_too_large",
       "review_due": false,
       "source_id": "SRC-2e412a1322faf9bf8750"
+    },
+    "SRC-3c80777c4b372209d4ad": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-12-02T05:45:26.062503+00:00",
+      "last_success": "2026-12-02T05:45:26.062503+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-3c80777c4b372209d4ad"
+    },
+    "SRC-422db1435416765faf8a": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-10-24T22:28:17.389424+00:00",
+      "last_success": "2026-10-24T22:28:17.389424+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-422db1435416765faf8a"
     },
     "SRC-451551bef56a17be854d": {
       "availability": "available",
@@ -145,29 +253,51 @@
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-16T21:04:52.541254+00:00",
-      "last_success": "2026-10-16T21:04:52.541254+00:00",
+      "last_attempt": "2026-12-31T23:32:11.214638+00:00",
+      "last_success": "2026-12-31T23:32:11.214638+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-4b6362da3df85f8c3873",
       "supported_records": {
-        "WBFS-18d0aa99be3b": "2026-10-16T21:04:52.541254+00:00"
+        "WBFS-18d0aa99be3b": "2026-12-31T23:32:11.214638+00:00"
       }
     },
     "SRC-4c8cc315415119bda93f": {
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-17T12:10:46.969224+00:00",
-      "last_success": "2026-10-17T12:10:46.969224+00:00",
+      "last_attempt": "2026-11-27T19:27:48.731876+00:00",
+      "last_success": "2026-11-27T19:27:48.731876+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-4c8cc315415119bda93f",
       "supported_records": {
-        "WBFS-7198af017d10": "2026-10-17T12:10:46.969224+00:00"
+        "WBFS-7198af017d10": "2026-11-26T13:52:12.586840+00:00"
       }
+    },
+    "SRC-527a540932a526d89bc3": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-30T03:25:45.013905+00:00",
+      "last_success": "2026-11-30T03:25:45.013905+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-527a540932a526d89bc3"
+    },
+    "SRC-5754c60ae1c321eb2c54": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-12-07T03:26:49.536468+00:00",
+      "last_success": "2026-12-07T03:26:49.536468+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-5754c60ae1c321eb2c54"
     },
     "SRC-584628a25a17403f5d40": {
       "availability": "unavailable",
@@ -180,37 +310,51 @@
       "source_id": "SRC-584628a25a17403f5d40"
     },
     "SRC-59ccf829aa23f90d9dcd": {
-      "availability": "available",
-      "failures": 0,
-      "first_failure": null,
-      "last_attempt": "2026-10-17T00:27:40.383598+00:00",
-      "last_success": "2026-10-17T00:27:40.383598+00:00",
-      "next_retry": null,
-      "reason": null,
-      "review_due": false,
+      "availability": "unavailable",
+      "failures": 8,
+      "first_failure": "2026-12-20T21:33:10.605588+00:00",
+      "last_attempt": "2026-12-29T02:56:47.260924+00:00",
+      "last_success": "2026-12-18T20:30:31.540596+00:00",
+      "next_retry": "2027-01-05T02:56:47.260924+00:00",
+      "reason": "http_403",
+      "review_due": true,
       "source_id": "SRC-59ccf829aa23f90d9dcd",
       "supported_records": {
-        "WBFS-2d6ba057efa8": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-40c2c19539bf": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-6de7dac309b3": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-8e423a7f55e7": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-9664baf9ee06": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-c9641b8c4531": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-f880c67a6f96": "2026-10-17T00:27:40.383598+00:00"
+        "WBFS-2d6ba057efa8": "2026-12-18T20:30:31.540596+00:00",
+        "WBFS-40c2c19539bf": "2026-12-18T20:30:31.540596+00:00",
+        "WBFS-6de7dac309b3": "2026-12-18T20:30:31.540596+00:00",
+        "WBFS-8e423a7f55e7": "2026-12-18T20:30:31.540596+00:00",
+        "WBFS-9664baf9ee06": "2026-12-18T20:30:31.540596+00:00",
+        "WBFS-c9641b8c4531": "2026-12-18T20:30:31.540596+00:00",
+        "WBFS-f880c67a6f96": "2026-12-18T20:30:31.540596+00:00"
       }
     },
     "SRC-5bb7de0a745da6920dbe": {
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-17T12:10:46.969224+00:00",
-      "last_success": "2026-10-17T12:10:46.969224+00:00",
+      "last_attempt": "2026-12-31T23:32:11.214638+00:00",
+      "last_success": "2026-12-31T23:32:11.214638+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-5bb7de0a745da6920dbe",
       "supported_records": {
-        "WBFS-b5b276373808": "2026-10-17T12:10:46.969224+00:00"
+        "WBFS-b5b276373808": "2026-12-31T23:32:11.214638+00:00"
+      }
+    },
+    "SRC-5e75a5854c92dfd9b398": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-24T14:50:37.674634+00:00",
+      "last_success": "2026-11-24T14:50:37.674634+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-5e75a5854c92dfd9b398",
+      "supported_records": {
+        "WBFS-966ef2cc840c": "2026-11-23T02:43:53.017245+00:00"
       }
     },
     "SRC-63889e081d16ae51a4c9": {
@@ -224,6 +368,31 @@
       "review_due": false,
       "source_id": "SRC-63889e081d16ae51a4c9"
     },
+    "SRC-6833d25109873ea23b3f": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-01T23:34:17.748054+00:00",
+      "last_success": "2026-11-01T23:34:17.748054+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-6833d25109873ea23b3f"
+    },
+    "SRC-68721ffde4967a5887f6": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-25T00:41:07.716687+00:00",
+      "last_success": "2026-11-25T00:41:07.716687+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-68721ffde4967a5887f6",
+      "supported_records": {
+        "WBFS-b3fd7e1f15e0": "2026-11-20T09:59:29.947498+00:00"
+      }
+    },
     "SRC-6dfbd9adc61d2bf2e323": {
       "availability": "available",
       "failures": 0,
@@ -235,6 +404,20 @@
       "review_due": false,
       "source_id": "SRC-6dfbd9adc61d2bf2e323"
     },
+    "SRC-70157883b3e5c6884538": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-24T14:50:37.674634+00:00",
+      "last_success": "2026-11-24T14:50:37.674634+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-70157883b3e5c6884538",
+      "supported_records": {
+        "WBFS-894921fe4a1e": "2026-11-23T02:43:53.017245+00:00"
+      }
+    },
     "SRC-793383253f504429c2fb": {
       "availability": "unavailable",
       "failures": 1,
@@ -244,6 +427,17 @@
       "reason": "content_too_large",
       "review_due": false,
       "source_id": "SRC-793383253f504429c2fb"
+    },
+    "SRC-81a2d9ede83711ff66dc": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-19T10:17:36.019904+00:00",
+      "last_success": "2026-11-19T10:17:36.019904+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-81a2d9ede83711ff66dc"
     },
     "SRC-81fa8b661606c4aa0245": {
       "availability": "available",
@@ -260,14 +454,14 @@
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-17T00:27:40.383598+00:00",
-      "last_success": "2026-10-17T00:27:40.383598+00:00",
+      "last_attempt": "2026-11-25T00:41:07.716687+00:00",
+      "last_success": "2026-11-25T00:41:07.716687+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-84958c32320348974a97",
       "supported_records": {
-        "WBFS-e1bd4ea695e6": "2026-10-17T00:27:40.383598+00:00"
+        "WBFS-e1bd4ea695e6": "2026-11-10T20:48:55.325370+00:00"
       }
     },
     "SRC-8689db0f7b3b5b6619be": {
@@ -280,6 +474,17 @@
       "reason": null,
       "review_due": false,
       "source_id": "SRC-8689db0f7b3b5b6619be"
+    },
+    "SRC-87c71267e2301a85dc04": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-12-11T18:06:24.625996+00:00",
+      "last_success": "2026-12-11T18:06:24.625996+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-87c71267e2301a85dc04"
     },
     "SRC-8e13f5d46b2668d2dae2": {
       "availability": "available",
@@ -294,11 +499,11 @@
     },
     "SRC-8f81bceae885d50b4ec8": {
       "availability": "removed",
-      "failures": 12,
+      "failures": 22,
       "first_failure": "2026-09-15T16:57:14.324563+00:00",
-      "last_attempt": "2026-10-14T23:12:41.273033+00:00",
+      "last_attempt": "2026-12-25T23:57:58.460435+00:00",
       "last_success": "2026-09-15T11:42:24.512042+00:00",
-      "next_retry": "2026-10-21T23:12:41.273033+00:00",
+      "next_retry": "2027-01-01T23:57:58.460435+00:00",
       "reason": "http_404",
       "review_due": true,
       "source_id": "SRC-8f81bceae885d50b4ec8"
@@ -307,53 +512,78 @@
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-17T12:10:46.969224+00:00",
-      "last_success": "2026-10-17T12:10:46.969224+00:00",
+      "last_attempt": "2026-11-25T21:39:01.203554+00:00",
+      "last_success": "2026-11-25T21:39:01.203554+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-8f8f07c75d8f6bf2ee85",
       "supported_records": {
-        "WBFS-5ee36b93256b": "2026-10-17T12:10:46.969224+00:00",
-        "WBFS-c391d02b3d97": "2026-10-17T12:10:46.969224+00:00"
+        "WBFS-5ee36b93256b": "2026-11-21T01:29:33.852131+00:00",
+        "WBFS-c391d02b3d97": "2026-11-21T01:29:33.852131+00:00"
+      }
+    },
+    "SRC-8fa85f586a906bb80c9d": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-10-25T22:32:13.083067+00:00",
+      "last_success": "2026-10-25T22:32:13.083067+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-8fa85f586a906bb80c9d"
+    },
+    "SRC-952cdb8ea3e764ffdb1a": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-12-31T01:01:38.586152+00:00",
+      "last_success": "2026-12-31T01:01:38.586152+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-952cdb8ea3e764ffdb1a",
+      "supported_records": {
+        "WBFS-b15eff69f486": "2026-12-30T11:50:29.905140+00:00"
       }
     },
     "SRC-95d69df5ac8c297ddf1a": {
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-17T06:54:55.823719+00:00",
-      "last_success": "2026-10-17T06:54:55.823719+00:00",
+      "last_attempt": "2026-12-31T17:53:01.392392+00:00",
+      "last_success": "2026-12-31T17:53:01.392392+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-95d69df5ac8c297ddf1a",
       "supported_records": {
-        "WBFS-22a7207f8823": "2026-10-17T06:54:55.823719+00:00",
-        "WBFS-236ee7e08350": "2026-10-17T06:54:55.823719+00:00",
-        "WBFS-34ad5ff406c7": "2026-10-17T06:54:55.823719+00:00",
-        "WBFS-56d6626ee956": "2026-10-17T06:54:55.823719+00:00",
-        "WBFS-8a5df7f75276": "2026-10-17T06:54:55.823719+00:00"
+        "WBFS-22a7207f8823": "2026-12-31T17:53:01.392392+00:00",
+        "WBFS-236ee7e08350": "2026-12-31T17:53:01.392392+00:00",
+        "WBFS-34ad5ff406c7": "2026-12-31T17:53:01.392392+00:00",
+        "WBFS-56d6626ee956": "2026-12-31T17:53:01.392392+00:00",
+        "WBFS-8a5df7f75276": "2026-12-31T17:53:01.392392+00:00"
       }
     },
     "SRC-9725f02d157f97e5ef0e": {
-      "availability": "available",
-      "failures": 0,
-      "first_failure": null,
-      "last_attempt": "2026-10-17T00:27:40.383598+00:00",
-      "last_success": "2026-10-17T00:27:40.383598+00:00",
-      "next_retry": null,
-      "reason": null,
-      "review_due": false,
+      "availability": "unavailable",
+      "failures": 6,
+      "first_failure": "2026-12-21T01:14:22.235107+00:00",
+      "last_attempt": "2026-12-29T02:56:47.260924+00:00",
+      "last_success": "2026-12-18T20:30:31.540596+00:00",
+      "next_retry": "2027-01-05T02:56:47.260924+00:00",
+      "reason": "http_403",
+      "review_due": true,
       "source_id": "SRC-9725f02d157f97e5ef0e",
       "supported_records": {
-        "WBFS-1a671ff0cb00": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-1dce1dc6b528": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-323ec48706a8": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-36dcf26562c9": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-42d3961e2f90": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-5b37a8259b91": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-a66bcab3fe68": "2026-10-17T00:27:40.383598+00:00"
+        "WBFS-1a671ff0cb00": "2026-12-18T20:30:31.540596+00:00",
+        "WBFS-1dce1dc6b528": "2026-12-18T20:30:31.540596+00:00",
+        "WBFS-323ec48706a8": "2026-12-18T20:30:31.540596+00:00",
+        "WBFS-36dcf26562c9": "2026-12-18T20:30:31.540596+00:00",
+        "WBFS-42d3961e2f90": "2026-12-18T20:30:31.540596+00:00",
+        "WBFS-5b37a8259b91": "2026-12-18T20:30:31.540596+00:00",
+        "WBFS-a66bcab3fe68": "2026-12-18T20:30:31.540596+00:00"
       }
     },
     "SRC-9e7dd9071d706ed5c426": {
@@ -367,6 +597,17 @@
       "review_due": false,
       "source_id": "SRC-9e7dd9071d706ed5c426"
     },
+    "SRC-aa2679fdc93db9e1e39c": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-01T18:55:29.597876+00:00",
+      "last_success": "2026-11-01T18:55:29.597876+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-aa2679fdc93db9e1e39c"
+    },
     "SRC-ac517c36b392652fb12c": {
       "availability": "available",
       "failures": 0,
@@ -377,6 +618,20 @@
       "reason": null,
       "review_due": false,
       "source_id": "SRC-ac517c36b392652fb12c"
+    },
+    "SRC-b0b6cc0b42fcff7e54d0": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-26T22:58:30.944591+00:00",
+      "last_success": "2026-11-26T22:58:30.944591+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-b0b6cc0b42fcff7e54d0",
+      "supported_records": {
+        "WBFS-eeebf7bae5a3": "2026-11-26T04:08:38.762191+00:00"
+      }
     },
     "SRC-b4f03fbca83559565a75": {
       "availability": "available",
@@ -404,8 +659,8 @@
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-17T06:54:55.823719+00:00",
-      "last_success": "2026-10-17T06:54:55.823719+00:00",
+      "last_attempt": "2026-10-17T18:29:21.676337+00:00",
+      "last_success": "2026-10-17T18:29:21.676337+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
@@ -416,6 +671,20 @@
         "WBFS-7414c293e43a": "2026-10-17T06:54:55.823719+00:00",
         "WBFS-b4cb5982e1de": "2026-10-17T06:54:55.823719+00:00",
         "WBFS-fb6dd3f19af8": "2026-10-17T06:54:55.823719+00:00"
+      }
+    },
+    "SRC-b7807669d6bffb14c3b6": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-28T12:57:06.719217+00:00",
+      "last_success": "2026-11-28T12:57:06.719217+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-b7807669d6bffb14c3b6",
+      "supported_records": {
+        "WBFS-ab1730080b86": "2026-11-26T22:58:30.944591+00:00"
       }
     },
     "SRC-b799bf4913ba713c281c": {
@@ -439,34 +708,45 @@
       "review_due": false,
       "source_id": "SRC-bd22c7b43e5f07f4c4bd"
     },
-    "SRC-c0c755b9956e51c39485": {
+    "SRC-beefd851e39da3a8d4d7": {
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-17T00:27:40.383598+00:00",
-      "last_success": "2026-10-17T00:27:40.383598+00:00",
+      "last_attempt": "2026-10-23T23:08:02.479104+00:00",
+      "last_success": "2026-10-23T23:08:02.479104+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
+      "source_id": "SRC-beefd851e39da3a8d4d7"
+    },
+    "SRC-c0c755b9956e51c39485": {
+      "availability": "unavailable",
+      "failures": 4,
+      "first_failure": "2026-12-19T18:22:42.280274+00:00",
+      "last_attempt": "2026-12-27T18:51:44.821676+00:00",
+      "last_success": "2026-12-19T07:51:38.717691+00:00",
+      "next_retry": "2027-01-03T18:51:44.821676+00:00",
+      "reason": "http_403",
+      "review_due": true,
       "source_id": "SRC-c0c755b9956e51c39485",
       "supported_records": {
-        "WBFS-bd37fd0fd837": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-ca4e617582a8": "2026-10-17T00:27:40.383598+00:00",
-        "WBFS-d7a89f9a34e8": "2026-10-17T00:27:40.383598+00:00"
+        "WBFS-bd37fd0fd837": "2026-12-19T07:51:38.717691+00:00",
+        "WBFS-ca4e617582a8": "2026-12-19T07:51:38.717691+00:00",
+        "WBFS-d7a89f9a34e8": "2026-12-19T07:51:38.717691+00:00"
       }
     },
     "SRC-c8093dbe1ffe89b313e5": {
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-17T06:54:55.823719+00:00",
-      "last_success": "2026-10-17T06:54:55.823719+00:00",
+      "last_attempt": "2026-12-31T23:32:11.214638+00:00",
+      "last_success": "2026-12-31T23:32:11.214638+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-c8093dbe1ffe89b313e5",
       "supported_records": {
-        "WBFS-1724bbaec9d9": "2026-10-17T06:54:55.823719+00:00"
+        "WBFS-1724bbaec9d9": "2026-12-31T23:32:11.214638+00:00"
       }
     },
     "SRC-c81b5bdcf727ad328176": {
@@ -484,42 +764,75 @@
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-17T12:10:46.969224+00:00",
-      "last_success": "2026-10-17T12:10:46.969224+00:00",
+      "last_attempt": "2026-12-31T23:32:11.214638+00:00",
+      "last_success": "2026-12-31T23:32:11.214638+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-c899caa09075ad06cf7d",
       "supported_records": {
-        "WBFS-19b3f49fe9a5": "2026-10-17T12:10:46.969224+00:00"
+        "WBFS-19b3f49fe9a5": "2026-12-31T23:32:11.214638+00:00"
       }
+    },
+    "SRC-ca75f5526f39dc12f12e": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-10-28T08:26:04.106619+00:00",
+      "last_success": "2026-10-28T08:26:04.106619+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-ca75f5526f39dc12f12e"
+    },
+    "SRC-cfb0b7e2b81f81a98c3d": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-29T03:02:07.155426+00:00",
+      "last_success": "2026-11-29T03:02:07.155426+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-cfb0b7e2b81f81a98c3d"
     },
     "SRC-d3650994e2a5867e428a": {
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-17T06:54:55.823719+00:00",
-      "last_success": "2026-10-17T06:54:55.823719+00:00",
+      "last_attempt": "2026-12-31T23:32:11.214638+00:00",
+      "last_success": "2026-12-31T23:32:11.214638+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
       "source_id": "SRC-d3650994e2a5867e428a",
       "supported_records": {
-        "WBFS-2ffa6a10e141": "2026-10-17T06:54:55.823719+00:00"
+        "WBFS-2ffa6a10e141": "2026-12-31T23:32:11.214638+00:00"
       }
     },
-    "SRC-d6378f0c47771bf00367": {
+    "SRC-d5a532f75d2e1f8d55c1": {
       "availability": "available",
       "failures": 0,
       "first_failure": null,
-      "last_attempt": "2026-10-14T18:36:35.791873+00:00",
-      "last_success": "2026-10-14T18:36:35.791873+00:00",
+      "last_attempt": "2026-11-28T02:40:27.327786+00:00",
+      "last_success": "2026-11-28T02:40:27.327786+00:00",
       "next_retry": null,
       "reason": null,
       "review_due": false,
+      "source_id": "SRC-d5a532f75d2e1f8d55c1"
+    },
+    "SRC-d6378f0c47771bf00367": {
+      "availability": "unavailable",
+      "failures": 4,
+      "first_failure": "2026-12-19T18:22:42.280274+00:00",
+      "last_attempt": "2026-12-26T18:50:53.819132+00:00",
+      "last_success": "2026-12-19T07:51:38.717691+00:00",
+      "next_retry": "2027-01-02T18:50:53.819132+00:00",
+      "reason": "http_403",
+      "review_due": true,
       "source_id": "SRC-d6378f0c47771bf00367",
       "supported_records": {
-        "WBFS-ce0e970c1361": "2026-10-14T18:36:35.791873+00:00"
+        "WBFS-ce0e970c1361": "2026-12-19T07:51:38.717691+00:00"
       }
     },
     "SRC-d741386aa98011d7e1cc": {
@@ -543,6 +856,28 @@
       "reason": null,
       "review_due": false,
       "source_id": "SRC-dbff9f50f73fb6ee5540"
+    },
+    "SRC-ddf306519114226344e3": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-12-24T06:15:00.649941+00:00",
+      "last_success": "2026-12-24T06:15:00.649941+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-ddf306519114226344e3"
+    },
+    "SRC-e148d027132c811aff50": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-15T06:24:16.592992+00:00",
+      "last_success": "2026-11-15T06:24:16.592992+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-e148d027132c811aff50"
     },
     "SRC-e23f6c26a3e4ca21957e": {
       "availability": "available",
@@ -577,6 +912,20 @@
       "review_due": false,
       "source_id": "SRC-e87d663f402e07c046a3"
     },
+    "SRC-eb2b3073578a1e6d22bd": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-26T04:08:38.762191+00:00",
+      "last_success": "2026-11-26T04:08:38.762191+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-eb2b3073578a1e6d22bd",
+      "supported_records": {
+        "WBFS-a3597c08306e": "2026-11-22T06:42:32.031409+00:00"
+      }
+    },
     "SRC-ec927a8e41ae096ec69b": {
       "availability": "unavailable",
       "failures": 1,
@@ -607,10 +956,21 @@
       "reason": "http_403",
       "review_due": false,
       "source_id": "SRC-f128005f7c3b20ab473f"
+    },
+    "SRC-ff47875e8650ff68a062": {
+      "availability": "available",
+      "failures": 0,
+      "first_failure": null,
+      "last_attempt": "2026-11-18T17:14:15.678214+00:00",
+      "last_success": "2026-11-18T17:14:15.678214+00:00",
+      "next_retry": null,
+      "reason": null,
+      "review_due": false,
+      "source_id": "SRC-ff47875e8650ff68a062"
     }
   },
   "context_notice": "Independent, non-governmental public-source research. Inclusion is not a finding of wrongdoing. Counts describe records in this tracker, not official totals, prevalence, compliance, risk or group behavior. Read the sources and preserve this context when sharing.",
-  "generated_at": "2026-10-17T12:10:46.969224+00:00",
+  "generated_at": "2026-12-31T23:32:11.214638+00:00",
   "pipeline_version": "0.3.0",
   "record_count": 0,
   "records": [],
