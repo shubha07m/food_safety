@@ -107,10 +107,19 @@ test('map plots only eligible area anchors and curated pandals, no restaurant la
   assert.equal(pandalMarkers([{ pandal_id: 'verified', name: 'Verified', latitude: 22.6, longitude: 88.36, coordinate_source: 'https://example.org/source' }]).length, 1);
   assert.equal(safeMarkers([{ kind: 'restaurant', id: 'x', label: 'x', lat: 22, lng: 88 }]).length, 0);
 });
-test('every published map-ready pandal becomes a marker', () => {
+test('every eligible anchor becomes a marker, independent of an older export coverage count', t => {
+  t.mock.timers.enable({ apis: ['Date'], now: new Date('2026-12-31T23:59:59Z') });
+  const cases = JSON.parse(readFileSync('tests/fixtures/puja_locations.json', 'utf8'));
+  const records = cases.map((c, i) => ({ ...c.record, pandal_id: `case-${i}`, name: c.label }));
+  assert.deepEqual(pandalMarkers(records).map(m => m.id),
+    cases.flatMap((c, i) => c.expected.map_eligible ? [`pandal-case-${i}`] : []));
+});
+test('published catalog search retains identities regardless of effective map visibility', () => {
   const catalog = JSON.parse(readFileSync('site/data/pandals.json', 'utf8'));
+  const parsed = parsePlaces(fixture(), catalog);
+  assert.deepEqual(parsed.pandals.map(p => p.pandal_id), catalog.records.map(p => p.pandal_id));
   const markers = pandalMarkers(catalog.records);
-  assert.equal(markers.length, catalog.coverage.map_ready_count);
+  assert.ok(markers.every(m => parsed.pandals.some(p => m.id === `pandal-${p.pandal_id}`)));
   assert.equal(new Set(markers.map(marker => marker.id)).size, markers.length);
 });
 test('map document has isolated CSP and parent keeps self-only scripts', () => {
