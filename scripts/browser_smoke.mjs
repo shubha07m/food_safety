@@ -6,6 +6,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 
 import { resolve } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 import { pandalMarkers } from '../site/map-host.mjs';
+import { directionsURL } from '../site/global-puja.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const origin = process.env.FOOD_SMOKE_ORIGIN || 'http://127.0.0.1:8000';
@@ -44,6 +45,7 @@ osmFixture.associations = osmFixture.pois.map((p, i) => ({ pandal_id: 'bagbazar-
 const original = JSON.parse(readFileSync(resolve(root, 'site/data/events.json'), 'utf8'));
 const pujaRecords = JSON.parse(readFileSync(resolve(root, 'site/data/pandals.json'), 'utf8')).records;
 const regionCount = region => pujaRecords.filter(p => p.region_id === region).length;
+const markerIDs = region => pandalMarkers(pujaRecords.filter(p => !region || p.region_id === region)).map(m => m.id);
 const californiaCount = regionCount('california');
 const at = '2026-01-03T00:00:00Z';
 const makeRow = (id, area, name) => ({
@@ -422,11 +424,11 @@ try {
   await evaluate("document.getElementById('puja-near-me').click()");
   await waitFor("document.getElementById('near-me-status').textContent.includes('permission was not granted')");
   await evaluate("document.querySelector('[data-map-scope=world]').click()");
-  assert.equal(await evaluate("document.getElementById('map-coverage').textContent.startsWith('24 ')") , true);
+  assert.equal(await evaluate(`document.getElementById('map-coverage').textContent.startsWith('${markerIDs().length} ')`) , true);
   assert.equal(await evaluate("document.querySelectorAll('#google-map-host iframe').length"),0);
   assert.equal(await evaluate("[...document.querySelectorAll('[data-safety-context]')].every(n=>n.hidden)"),true);
   await evaluate("document.querySelector('[data-map-scope=region]').click()");
-  assert.equal(await evaluate("document.getElementById('map-coverage').textContent.startsWith('2 ')") , true);
+  assert.equal(await evaluate(`document.getElementById('map-coverage').textContent.startsWith('${markerIDs('london').length} ')`) , true);
   await evaluate("document.dispatchEvent(new CustomEvent('foodpath-select-pandal',{detail:'bagbazar-sarbojanin'}))");
   await waitFor("new URL(location.href).searchParams.get('region') === 'kolkata'");
   if (foodMode !== 'google') {
@@ -581,17 +583,23 @@ try {
     await evaluate("document.querySelector('[data-map-scope=world]').click()");
     assert.equal(await evaluate("document.querySelectorAll('#google-map-host iframe').length"),0);
     await evaluate("document.getElementById('load-google-map').click();document.getElementById('load-google-map').click()");
-    await waitFor("(()=>{try{return document.querySelector('#google-map-host iframe')?.contentWindow.__foodpathTestMap?.data.features.length === 24}catch{return false}})()");
+    await waitFor(`(()=>{try{return document.querySelector('#google-map-host iframe')?.contentWindow.__foodpathTestMap?.data.features.length === ${markerIDs().length}}catch{return false}})()`);
     assert.equal(await evaluate("document.querySelector('#google-map-host iframe').contentWindow.__foodpathMapInstances"),1);
     assert.equal(await evaluate("document.querySelector('#google-map-host iframe').contentWindow.__foodpathTestMap.data.features.every(f=>f.properties.kind==='pandal')"),true);
-    assert.equal(await evaluate("document.querySelector('#google-map-host iframe').contentWindow.__foodpathTestMap.bounds.length"),24);
+    assert.equal(await evaluate("document.querySelector('#google-map-host iframe').contentWindow.__foodpathTestMap.bounds.length"),markerIDs().length);
     for (const [id,region] of [['ca-pashchimi','california'],['gta-apcat','toronto'],['melbourne-melba','melbourne'],['london-bcsc','london'],['ekdalia-evergreen-club-durga-puja','kolkata']]) {
-      await evaluate(`(()=>{const w=document.querySelector('#google-map-host iframe').contentWindow;const f=w.__foodpathTestMap.data.features.find(f=>f.id==='pandal-${id}');w.__foodpathTestMap.data.listeners.click({feature:f,latLng:{}});w.__foodpathInfo.content.querySelector('button').click();})()`);
+      const mapped = markerIDs().includes(`pandal-${id}`);
+      if (mapped) {
+        await evaluate(`(()=>{const w=document.querySelector('#google-map-host iframe').contentWindow;const f=w.__foodpathTestMap.data.features.find(f=>f.id==='pandal-${id}');w.__foodpathTestMap.data.listeners.click({feature:f,latLng:{}});w.__foodpathInfo.content.querySelector('button').click();})()`);
+      } else {
+        assert.equal(await evaluate(`document.querySelector('#google-map-host iframe').contentWindow.__foodpathTestMap.data.features.some(f=>f.id==='pandal-${id}')`),false);
+        await evaluate(`document.dispatchEvent(new CustomEvent('foodpath-select-pandal',{detail:'${id}'}))`);
+      }
       await waitFor(`new URL(location.href).searchParams.get('pandal') === '${id}' && new URL(location.href).searchParams.get('region') === '${region}'`);
-      assert.equal(await evaluate("document.querySelector('#google-map-host iframe').contentWindow.__foodpathTestMap.zoom"),14);
+      if (mapped) assert.equal(await evaluate("document.querySelector('#google-map-host iframe').contentWindow.__foodpathTestMap.zoom"),14);
     }
     await evaluate("document.querySelector('[data-map-scope=region]').click()");
-    await waitFor("document.querySelector('#google-map-host iframe').contentWindow.__foodpathTestMap.data.features.filter(f=>f.properties.kind==='pandal').length === 14");
+    await waitFor(`document.querySelector('#google-map-host iframe').contentWindow.__foodpathTestMap.data.features.filter(f=>f.properties.kind==='pandal').length === ${markerIDs('kolkata').length}`);
     assert.equal(await evaluate("document.querySelector('#google-map-host iframe').contentWindow.__foodpathMapInstances"),1);
     assert.equal(await evaluate("document.querySelector('#google-map-host iframe').contentDocument.querySelectorAll('script[src*=maps]').length"),1);
     for (const region of ['london', 'toronto', 'melbourne', 'california', 'kolkata']) {
@@ -620,7 +628,7 @@ try {
       }
       console.log(`Regional presentation: ${region}, ${rows.length} published, ${names.length} featured, ${markerIDs.length} eligible markers; desktop/mobile passed.`);
     }
-    console.log('Configured browser map transport: synthetic Google fixture; all five world-marker selections passed, one map instance/script.');
+    console.log('Configured browser map transport: synthetic Google fixture; eligible markers and historical catalog selections passed, one map instance/script.');
   }
   // Rich/historical profile fixtures are browser-memory only, never catalog facts.
   await command('Page.navigate', {url:origin+'/?region=london&pandal=london-bcsc'});
@@ -630,19 +638,20 @@ try {
     const p=data.records.find(p=>p.pandal_id==='london-bcsc');
     const anchors=[...document.querySelectorAll('.puja-actions a')];
     const direction=anchors.find(a=>a.textContent==='Directions');
-    return {destination:new URL(direction.href).searchParams.get('destination'),
-      expected:p.edition.location.latitude+','+p.edition.location.longitude,
-      target:direction.target,rel:direction.rel,
+    return {href:direction?.href ?? null,
+      target:direction?.target,rel:direction?.rel,
       official:anchors.some(a=>a.textContent==='Official site'),
       share:[...document.querySelectorAll('.puja-actions button')].some(b=>b.textContent==='Share Puja')};
   })()`);
-  assert.equal(profileActions.destination,profileActions.expected);
-  assert.equal(profileActions.target,'_blank');
-  assert.equal(profileActions.rel,'noopener noreferrer');
+  assert.equal(profileActions.href,directionsURL(pujaRecords.find(p=>p.pandal_id==='london-bcsc')));
+  if (profileActions.href) {
+    assert.equal(profileActions.target,'_blank');
+    assert.equal(profileActions.rel,'noopener noreferrer');
+  }
   assert.ok(profileActions.official && profileActions.share);
   for (const [width,bn,historical] of [[1440,false,false],[768,false,true],[390,true,false]]) {
     await command('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:width<600});
-    await evaluate(`(async()=>{const {renderProfile}=await import('./puja-profile.mjs');const data=await (await fetch('data/pandals.json')).json();const p=structuredClone(data.records.find(p=>p.pandal_id==='london-bcsc'));p.name='Fixture profile — not published';p.edition.year=${historical ? 2025 : 2026};p.edition.programme_notes=[{title:'Fixture programme',text:'Synthetic cultural highlight',evidence:p.sources}];p.about={text:'Synthetic source-grounded introduction fixture',evidence:p.sources};document.querySelector('.puja-profile').replaceWith(renderProfile(p,{label:'London'},[],${bn}));})()`);
+    await evaluate(`(async()=>{const {renderProfile}=await import('./puja-profile.mjs');const data=await (await fetch('data/pandals.json')).json();const p=structuredClone(data.records.find(p=>p.pandal_id==='london-bcsc'));p.name='Fixture profile — not published';p.edition.year=new Date().getUTCFullYear()-${historical ? 1 : 0};p.edition.start_date=p.edition.year+'-10-17';p.edition.end_date=p.edition.year+'-10-18';p.edition.programme_notes=[{title:'Fixture programme',text:'Synthetic cultural highlight',evidence:p.sources}];p.about={text:'Synthetic source-grounded introduction fixture',evidence:p.sources};document.querySelector('.puja-profile').replaceWith(renderProfile(p,{label:'London'},[],${bn}));})()`);
     assert.equal(await evaluate('document.documentElement.scrollWidth <= innerWidth'),true);
     assert.equal(await evaluate("document.querySelector('.puja-profile').textContent.includes('Fixture programme')"),!historical);
     if(historical) assert.equal(await evaluate("[...document.querySelectorAll('.puja-actions a')].some(a=>a.textContent==='Directions')"),false);
@@ -655,6 +664,7 @@ try {
     const {renderProfile}=await import('./puja-profile.mjs');
     const data=await (await fetch('data/pandals.json')).json();
     const p=structuredClone(data.records.find(p=>p.pandal_id==='london-bcsc'));
+    p.edition.year=new Date().getUTCFullYear();
     p.edition.location.latitude=null;p.edition.location.longitude=null;
     document.querySelector('.puja-profile').replaceWith(renderProfile(p,{label:'London'},[],false));
     const a=[...document.querySelectorAll('.puja-actions a')].find(a=>a.textContent==='Directions');
@@ -662,6 +672,34 @@ try {
       expected:[p.edition.location.venue,p.edition.location.address,p.edition.location.city].filter(Boolean).join(', ')};
   })()`);
   assert.equal(addressTarget.actual,addressTarget.expected);
+  // Fixed synthetic edition, controlled UTC boundary; never alter published data.
+  for (const [at, current] of [['2026-12-31T23:59:59Z',true],['2027-01-01T00:00:00Z',false],['2030-01-01T00:00:00Z',false]]) {
+    const result = await evaluate(`(async()=>{
+      const {renderProfile}=await import('./puja-profile.mjs');
+      const {pandalMarkers}=await import('./map-host.mjs');
+      const {nearestPujas}=await import('./global-puja.mjs');
+      const {parsePlaces,searchPandals}=await import('./puja.mjs');
+      const loc={latitude:51.5,longitude:0,venue:'Fixture Hall',coordinate_precision:'venue',coordinate_source:'https://example.org/fixture'};
+      const p={pandal_id:'rollover-fixture',name:'Rollover Fixture',area:'Fixture area',region_id:'london',...loc,
+        sources:[{source_url:'https://example.org/fixture',source_title:'Fixture',quote:'Fixture 2026'}],
+        edition:{year:2026,confirmed:true,venue_reviewed:true,location:loc,start_date:'2026-10-17',end_date:'2026-10-18',timezone:'Europe/London'}};
+      const before=JSON.stringify(p), NativeDate=Date;
+      try {
+        globalThis.Date=class extends NativeDate {
+          constructor(...args){super(...(args.length?args:[${JSON.stringify(at)}]));}
+          static now(){return NativeDate.parse(${JSON.stringify(at)});}
+        };
+        const parsed=parsePlaces({schema_version:'places-1',association_semantics:'historical_discovery_not_current_proximity',pandals:[],restaurants:[],associations:[]},{records:[p]});
+        document.querySelector('.puja-profile').replaceWith(renderProfile(p,{label:'London'},[],false));
+        return {search:searchPandals(parsed.index,'Rollover Fixture').length,
+          markers:pandalMarkers([p]).length,near:nearestPujas([p],loc).length,
+          directions:[...document.querySelectorAll('.puja-actions a')].some(a=>a.textContent==='Directions'),
+          retained:JSON.stringify(p)===before};
+      } finally {globalThis.Date=NativeDate;}
+    })()`);
+    assert.deepEqual(result,{search:1,markers:current?1:0,near:current?1:0,directions:current,retained:true});
+  }
+  console.log('Controlled UTC rollover: current, expired and later-year profiles retain searchable identities; stale map/Near Me/Directions excluded.');
   // Optional Puja delights: real audio decoding, no preload, fixture-only counter count.
   assert.equal(dhaakRequests, 0, 'No audio request before an explicit play gesture');
   assert.equal(dhaakVideoRequests, 0, 'No video request before an explicit play gesture');
